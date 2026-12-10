@@ -1,0 +1,5826 @@
+{
+ "version": 1,
+ "settings": {
+  "theme": "rose",
+  "motion": "full",
+  "passRate": 0.6,
+  "excellentRate": 0.85,
+  "subject": "数学",
+  "teacher": "王老师",
+  "searchMode": "filter",
+  "mode": "light"
+ },
+ "meta": {
+  "savedAt": 1796863935777
+ },
+ "classes": [
+  {
+   "id": "80c21hu6",
+   "name": "高一(2)班",
+   "grade": "高一",
+   "students": [
+    {
+     "id": "bvi2aiu6",
+     "no": "20260101",
+     "name": "王梓涵",
+     "status": "在读"
+    },
+    {
+     "id": "c506uxkb",
+     "no": "20260102",
+     "name": "李思远",
+     "status": "在读"
+    },
+    {
+     "id": "ujv4oand",
+     "no": "20260103",
+     "name": "张雨萱",
+     "status": "在读"
+    },
+    {
+     "id": "2jq5svoa",
+     "no": "20260104",
+     "name": "刘子墨",
+     "status": "在读"
+    },
+    {
+     "id": "qk05ifhh",
+     "no": "20260105",
+     "name": "陈嘉懿",
+     "status": "在读"
+    },
+    {
+     "id": "58oo45vk",
+     "no": "20260106",
+     "name": "杨浩然",
+     "status": "在读"
+    },
+    {
+     "id": "mdyc39ji",
+     "no": "20260107",
+     "name": "赵梓萱",
+     "status": "在读"
+    },
+    {
+     "id": "fst9lvzu",
+     "no": "20260108",
+     "name": "黄诗涵",
+     "status": "在读"
+    },
+    {
+     "id": "cady6zm0",
+     "no": "20260109",
+     "name": "周子涵",
+     "status": "在读"
+    },
+    {
+     "id": "xqc4l5l5",
+     "no": "20260110",
+     "name": "吴雨桐",
+     "status": "在读"
+    },
+    {
+     "id": "tt5jxza8",
+     "no": "20260111",
+     "name": "徐若曦",
+     "status": "在读"
+    },
+    {
+     "id": "gh35znqu",
+     "no": "20260112",
+     "name": "孙一诺",
+     "status": "在读"
+    },
+    {
+     "id": "gxpl06y0",
+     "no": "20260113",
+     "name": "马艺涵",
+     "status": "在读"
+    },
+    {
+     "id": "91hmu5xr",
+     "no": "20260114",
+     "name": "朱可欣",
+     "status": "在读"
+    },
+    {
+     "id": "nl7xnjya",
+     "no": "20260115",
+     "name": "胡睿泽",
+     "status": "在读"
+    }
+   ],
+   "target": null
+  },
+  {
+   "id": "ljfwddi7",
+   "name": "高一(5)班",
+   "grade": "高一",
+   "students": [
+    {
+     "id": "fi68opaa",
+     "no": "20260201",
+     "name": "郭子轩",
+     "status": "在读"
+    },
+    {
+     "id": "jcqdlwcc",
+     "no": "20260202",
+     "name": "何欣怡",
+     "status": "在读"
+    },
+    {
+     "id": "8p26kvt1",
+     "no": "20260203",
+     "name": "高一鸣",
+     "status": "在读"
+    },
+    {
+     "id": "7nx30r5c",
+     "no": "20260204",
+     "name": "林清越",
+     "status": "在读"
+    },
+    {
+     "id": "p8p0lxb1",
+     "no": "20260205",
+     "name": "罗嘉言",
+     "status": "在读"
+    },
+    {
+     "id": "061bxexf",
+     "no": "20260206",
+     "name": "郑思琪",
+     "status": "在读"
+    },
+    {
+     "id": "9nag1bl4",
+     "no": "20260207",
+     "name": "梁文博",
+     "status": "在读"
+    },
+    {
+     "id": "ai8iw33l",
+     "no": "20260208",
+     "name": "谢梓萱",
+     "status": "在读"
+    },
+    {
+     "id": "n6vvb4cy",
+     "no": "20260209",
+     "name": "唐予涵",
+     "status": "在读"
+    },
+    {
+     "id": "scvmh7tr",
+     "no": "20260210",
+     "name": "许晋安",
+     "status": "在读"
+    },
+    {
+     "id": "9isw4cqq",
+     "no": "20260211",
+     "name": "邓佳宁",
+     "status": "在读"
+    },
+    {
+     "id": "atvz9l78",
+     "no": "20260212",
+     "name": "曹梦琪",
+     "status": "在读"
+    },
+    {
+     "id": "y81bp97j",
+     "no": "20260213",
+     "name": "彭宇航",
+     "status": "在读"
+    },
+    {
+     "id": "0okf20wf",
+     "no": "20260214",
+     "name": "曾若彤",
+     "status": "在读"
+    }
+   ],
+   "target": null
+  },
+  {
+   "id": "0o0f2y0u",
+   "name": "高二(3)班",
+   "grade": "高二",
+   "students": [
+    {
+     "id": "20ahzi1x",
+     "no": "20260301",
+     "name": "萧亦然",
+     "status": "在读"
+    },
+    {
+     "id": "xpt8k34b",
+     "no": "20260302",
+     "name": "田静宜",
+     "status": "在读"
+    },
+    {
+     "id": "307q66ka",
+     "no": "20260303",
+     "name": "董沐阳",
+     "status": "在读"
+    },
+    {
+     "id": "m06f12my",
+     "no": "20260304",
+     "name": "袁语彤",
+     "status": "在读"
+    },
+    {
+     "id": "12az3p1z",
+     "no": "20260305",
+     "name": "潘子豪",
+     "status": "在读"
+    },
+    {
+     "id": "zso964m0",
+     "no": "20260306",
+     "name": "蒋雨薇",
+     "status": "在读"
+    },
+    {
+     "id": "s150c3h2",
+     "no": "20260307",
+     "name": "蔡明轩",
+     "status": "在读"
+    },
+    {
+     "id": "h453a55c",
+     "no": "20260308",
+     "name": "余思彤",
+     "status": "在读"
+    },
+    {
+     "id": "a9s23zii",
+     "no": "20260309",
+     "name": "杜晨阳",
+     "status": "在读"
+    },
+    {
+     "id": "v1bztlef",
+     "no": "20260310",
+     "name": "叶知秋",
+     "status": "在读"
+    },
+    {
+     "id": "975tmuq2",
+     "no": "20260311",
+     "name": "程子谦",
+     "status": "在读"
+    },
+    {
+     "id": "oo6ibh0v",
+     "no": "20260312",
+     "name": "苏晚晴",
+     "status": "在读"
+    }
+   ],
+   "target": null
+  },
+  {
+   "id": "mf7etkdr",
+   "name": "高一（1）班",
+   "grade": "",
+   "students": [
+    {
+     "id": "4w5wjvog",
+     "name": "段睿泽",
+     "no": "20261101",
+     "status": "在读"
+    },
+    {
+     "id": "0cbezg8v",
+     "name": "秦沐阳",
+     "no": "20261102",
+     "status": "在读"
+    },
+    {
+     "id": "n9jpoei1",
+     "name": "廖梓豪",
+     "no": "20261103",
+     "status": "在读"
+    },
+    {
+     "id": "qfutsu1y",
+     "name": "郝俊杰",
+     "no": "20261104",
+     "status": "在读"
+    },
+    {
+     "id": "5qtejngg",
+     "name": "邓思琪",
+     "no": "20261105",
+     "status": "在读"
+    },
+    {
+     "id": "p45irgon",
+     "name": "曹知秋",
+     "no": "20261106",
+     "status": "在读"
+    },
+    {
+     "id": "gu3a5eul",
+     "name": "韦嘉懿",
+     "no": "20261107",
+     "status": "在读"
+    },
+    {
+     "id": "34qhv7bv",
+     "name": "邓语彤",
+     "no": "20261108",
+     "status": "在读"
+    },
+    {
+     "id": "kma2enbn",
+     "name": "范欣怡",
+     "no": "20261109",
+     "status": "在读"
+    },
+    {
+     "id": "t5rem9ay",
+     "name": "田睿泽",
+     "no": "20261110",
+     "status": "在读"
+    },
+    {
+     "id": "8wjfkbvu",
+     "name": "梁浩然",
+     "no": "20261111",
+     "status": "在读"
+    },
+    {
+     "id": "610ki54n",
+     "name": "范志强",
+     "no": "20261112",
+     "status": "在读"
+    },
+    {
+     "id": "j5q80za7",
+     "name": "任睿泽",
+     "no": "20261113",
+     "status": "在读"
+    },
+    {
+     "id": "xrrrppk4",
+     "name": "贾晚晴",
+     "no": "20261114",
+     "status": "在读"
+    },
+    {
+     "id": "4fjmpwqh",
+     "name": "曾晨曦",
+     "no": "20261115",
+     "status": "在读"
+    },
+    {
+     "id": "930cnu55",
+     "name": "崔文博",
+     "no": "20261116",
+     "status": "在读"
+    },
+    {
+     "id": "l8ncxcsq",
+     "name": "冯欣怡",
+     "no": "20261117",
+     "status": "在读"
+    },
+    {
+     "id": "wdwc3ejr",
+     "name": "汪欣妍",
+     "no": "20261118",
+     "status": "在读"
+    },
+    {
+     "id": "gu9fdcuz",
+     "name": "余可欣",
+     "no": "20261119",
+     "status": "在读"
+    },
+    {
+     "id": "agkditnr",
+     "name": "胡书瑶",
+     "no": "20261120",
+     "status": "在读"
+    },
+    {
+     "id": "exab3fzp",
+     "name": "陶梓萱",
+     "no": "20261121",
+     "status": "在读"
+    },
+    {
+     "id": "1w07pb1h",
+     "name": "苏泽宇",
+     "no": "20261122",
+     "status": "在读"
+    },
+    {
+     "id": "00dmr0b1",
+     "name": "潘清越",
+     "no": "20261123",
+     "status": "在读"
+    },
+    {
+     "id": "gxkgz85i",
+     "name": "姚明轩",
+     "no": "20261124",
+     "status": "在读"
+    },
+    {
+     "id": "jvtpao9o",
+     "name": "陆欣怡",
+     "no": "20261125",
+     "status": "在读"
+    },
+    {
+     "id": "bo8684uo",
+     "name": "崔敬轩",
+     "no": "20261126",
+     "status": "在读"
+    },
+    {
+     "id": "j2qrm2si",
+     "name": "龚嘉言",
+     "no": "20261127",
+     "status": "在读"
+    },
+    {
+     "id": "d4oqp38v",
+     "name": "王欣妍",
+     "no": "20261128",
+     "status": "在读"
+    },
+    {
+     "id": "777hdozh",
+     "name": "邓志强",
+     "no": "20261129",
+     "status": "在读"
+    },
+    {
+     "id": "m6is2ma3",
+     "name": "马沐阳",
+     "no": "20261130",
+     "status": "在读"
+    },
+    {
+     "id": "x5ztj0pz",
+     "name": "张静宜",
+     "no": "20261131",
+     "status": "在读"
+    },
+    {
+     "id": "jvqgb2xr",
+     "name": "武静宜",
+     "no": "20261132",
+     "status": "在读"
+    },
+    {
+     "id": "ln4clxmn",
+     "name": "李宇航",
+     "no": "20261133",
+     "status": "在读"
+    },
+    {
+     "id": "jlfk13mr",
+     "name": "尹一诺",
+     "no": "20261134",
+     "status": "在读"
+    },
+    {
+     "id": "arj99bt1",
+     "name": "陈文博",
+     "no": "20261135",
+     "status": "在读"
+    },
+    {
+     "id": "exajc987",
+     "name": "唐梦琪",
+     "no": "20261136",
+     "status": "在读"
+    },
+    {
+     "id": "yzij08hq",
+     "name": "周一诺",
+     "no": "20261137",
+     "status": "在读"
+    },
+    {
+     "id": "xclvc7sr",
+     "name": "崔梓萱",
+     "no": "20261138",
+     "status": "在读"
+    },
+    {
+     "id": "iqn12qtk",
+     "name": "孔静宜",
+     "no": "20261139",
+     "status": "在读"
+    },
+    {
+     "id": "prnsd1ky",
+     "name": "毛梦瑶",
+     "no": "20261140",
+     "status": "在读"
+    },
+    {
+     "id": "17mjq011",
+     "name": "贾子墨",
+     "no": "20261141",
+     "status": "在读"
+    },
+    {
+     "id": "g1k4hh74",
+     "name": "付俊杰",
+     "no": "20261142",
+     "status": "在读"
+    },
+    {
+     "id": "5dz5h52q",
+     "name": "杜诗涵",
+     "no": "20261143",
+     "status": "在读"
+    },
+    {
+     "id": "gkntmtyy",
+     "name": "钱欣悦",
+     "no": "20261144",
+     "status": "在读"
+    },
+    {
+     "id": "qo6akxmi",
+     "name": "万子涵",
+     "no": "20261145",
+     "status": "在读"
+    }
+   ],
+   "target": null
+  },
+  {
+   "id": "gojy31f9",
+   "name": "高一(4)",
+   "grade": "",
+   "students": [
+    {
+     "id": "0c98uj9j",
+     "name": "卢书瑶",
+     "no": "20261401",
+     "status": "在读"
+    },
+    {
+     "id": "qendxmb3",
+     "name": "贾嘉言",
+     "no": "20261402",
+     "status": "在读"
+    },
+    {
+     "id": "0c79d2bl",
+     "name": "韩睿泽",
+     "no": "20261403",
+     "status": "在读"
+    },
+    {
+     "id": "hm8b1dyi",
+     "name": "邵清越",
+     "no": "20261404",
+     "status": "在读"
+    },
+    {
+     "id": "u2rx9ysz",
+     "name": "黄文博",
+     "no": "20261405",
+     "status": "在读"
+    },
+    {
+     "id": "0njn599e",
+     "name": "范若彤",
+     "no": "20261406",
+     "status": "在读"
+    },
+    {
+     "id": "g8m5bxbg",
+     "name": "陈欣悦",
+     "no": "20261407",
+     "status": "在读"
+    },
+    {
+     "id": "sk0zfkhq",
+     "name": "程睿泽",
+     "no": "20261408",
+     "status": "在读"
+    },
+    {
+     "id": "dqtayxzr",
+     "name": "曾芷若",
+     "no": "20261409",
+     "status": "在读"
+    },
+    {
+     "id": "6e0bzw3g",
+     "name": "黎雨泽",
+     "no": "20261410",
+     "status": "在读"
+    },
+    {
+     "id": "h7fkqxd9",
+     "name": "顾欣悦",
+     "no": "20261411",
+     "status": "在读"
+    },
+    {
+     "id": "dwpzwk2w",
+     "name": "许清越",
+     "no": "20261412",
+     "status": "在读"
+    },
+    {
+     "id": "dntngylh",
+     "name": "程天佑",
+     "no": "20261413",
+     "status": "在读"
+    },
+    {
+     "id": "tqvequ3y",
+     "name": "何文博",
+     "no": "20261414",
+     "status": "在读"
+    },
+    {
+     "id": "8niie7l4",
+     "name": "廖敬轩",
+     "no": "20261415",
+     "status": "在读"
+    },
+    {
+     "id": "tbq1uaak",
+     "name": "戴子昂",
+     "no": "20261416",
+     "status": "在读"
+    },
+    {
+     "id": "q3p7fx00",
+     "name": "郝思远",
+     "no": "20261417",
+     "status": "在读"
+    },
+    {
+     "id": "333qg07o",
+     "name": "邹佳琪",
+     "no": "20261418",
+     "status": "在读"
+    },
+    {
+     "id": "r5jz9jk2",
+     "name": "田若彤",
+     "no": "20261419",
+     "status": "在读"
+    },
+    {
+     "id": "vglj9vuf",
+     "name": "贾芷若",
+     "no": "20261420",
+     "status": "在读"
+    },
+    {
+     "id": "w3ggzoct",
+     "name": "潘思远",
+     "no": "20261421",
+     "status": "在读"
+    },
+    {
+     "id": "m1nnl8y2",
+     "name": "宋晨曦",
+     "no": "20261422",
+     "status": "在读"
+    },
+    {
+     "id": "urpc6420",
+     "name": "马思远",
+     "no": "20261423",
+     "status": "在读"
+    },
+    {
+     "id": "miig5rj4",
+     "name": "姚宇航",
+     "no": "20261424",
+     "status": "在读"
+    },
+    {
+     "id": "qbqmug9x",
+     "name": "李诗涵",
+     "no": "20261425",
+     "status": "在读"
+    },
+    {
+     "id": "5tk9go0k",
+     "name": "邓睿泽",
+     "no": "20261426",
+     "status": "在读"
+    },
+    {
+     "id": "yb32n5m1",
+     "name": "郭沐阳",
+     "no": "20261427",
+     "status": "在读"
+    },
+    {
+     "id": "yyif4x90",
+     "name": "何明轩",
+     "no": "20261428",
+     "status": "在读"
+    },
+    {
+     "id": "mhvdss53",
+     "name": "钱书瑶",
+     "no": "20261429",
+     "status": "在读"
+    },
+    {
+     "id": "zbf3e2xc",
+     "name": "韩文博",
+     "no": "20261430",
+     "status": "在读"
+    },
+    {
+     "id": "agvcofmj",
+     "name": "曾子谦",
+     "no": "20261431",
+     "status": "在读"
+    },
+    {
+     "id": "7f98akv6",
+     "name": "毛沐阳",
+     "no": "20261432",
+     "status": "在读"
+    },
+    {
+     "id": "whjd43j1",
+     "name": "许子谦",
+     "no": "20261433",
+     "status": "在读"
+    },
+    {
+     "id": "e2835gva",
+     "name": "蒋语彤",
+     "no": "20261434",
+     "status": "在读"
+    },
+    {
+     "id": "k4e3zr9f",
+     "name": "石佳琪",
+     "no": "20261435",
+     "status": "在读"
+    },
+    {
+     "id": "3id6os0c",
+     "name": "吕梓豪",
+     "no": "20261436",
+     "status": "在读"
+    },
+    {
+     "id": "okyf06zg",
+     "name": "史睿泽",
+     "no": "20261437",
+     "status": "在读"
+    },
+    {
+     "id": "pjpjyn24",
+     "name": "卢清越",
+     "no": "20261438",
+     "status": "在读"
+    },
+    {
+     "id": "ct94sezk",
+     "name": "邹梦瑶",
+     "no": "20261439",
+     "status": "在读"
+    },
+    {
+     "id": "lhgeqgfd",
+     "name": "吕沐阳",
+     "no": "20261440",
+     "status": "在读"
+    },
+    {
+     "id": "oue1iyyy",
+     "name": "钟子墨",
+     "no": "20261441",
+     "status": "在读"
+    },
+    {
+     "id": "c6cdd4au",
+     "name": "曾雅静",
+     "no": "20261442",
+     "status": "在读"
+    },
+    {
+     "id": "r85jjo52",
+     "name": "胡睿泽",
+     "no": "20261443",
+     "status": "在读"
+    }
+   ],
+   "target": 70
+  },
+  {
+   "id": "sjsek0ro",
+   "name": "201",
+   "grade": "高二",
+   "students": [
+    {
+     "id": "6rxrsxpu",
+     "name": "陈佳琪",
+     "no": "20272101",
+     "status": "在读"
+    },
+    {
+     "id": "qcfqribd",
+     "name": "向睿泽",
+     "no": "20272102",
+     "status": "在读"
+    },
+    {
+     "id": "oaprxyd4",
+     "name": "孙梦瑶",
+     "no": "20272103",
+     "status": "在读"
+    },
+    {
+     "id": "shn3kp9b",
+     "name": "陶宇航",
+     "no": "20272104",
+     "status": "在读"
+    },
+    {
+     "id": "eq22kun6",
+     "name": "尹欣悦",
+     "no": "20272105",
+     "status": "在读"
+    },
+    {
+     "id": "sd45zsy0",
+     "name": "姜子墨",
+     "no": "20272106",
+     "status": "在读"
+    },
+    {
+     "id": "13zcg1mw",
+     "name": "钟天佑",
+     "no": "20272107",
+     "status": "在读"
+    },
+    {
+     "id": "8nqdrefn",
+     "name": "段浩然",
+     "no": "20272108",
+     "status": "在读"
+    },
+    {
+     "id": "6ymolfnx",
+     "name": "田欣悦",
+     "no": "20272109",
+     "status": "在读"
+    },
+    {
+     "id": "js4gix0a",
+     "name": "秦梓萱",
+     "no": "20272110",
+     "status": "在读"
+    },
+    {
+     "id": "07e5fsxc",
+     "name": "陈思琪",
+     "no": "20272111",
+     "status": "在读"
+    },
+    {
+     "id": "gs8y1kg2",
+     "name": "郭嘉懿",
+     "no": "20272112",
+     "status": "在读"
+    },
+    {
+     "id": "cuj414zo",
+     "name": "姜若曦",
+     "no": "20272113",
+     "status": "在读"
+    },
+    {
+     "id": "onyi1apn",
+     "name": "付知秋",
+     "no": "20272114",
+     "status": "在读"
+    },
+    {
+     "id": "9hwtl4e0",
+     "name": "王雨泽",
+     "no": "20272115",
+     "status": "在读"
+    },
+    {
+     "id": "62610lgg",
+     "name": "邵嘉言",
+     "no": "20272116",
+     "status": "在读"
+    },
+    {
+     "id": "wuagti88",
+     "name": "袁子昂",
+     "no": "20272117",
+     "status": "在读"
+    },
+    {
+     "id": "fxks5zv3",
+     "name": "陈明轩",
+     "no": "20272118",
+     "status": "在读"
+    },
+    {
+     "id": "r1fiz91v",
+     "name": "邓语彤",
+     "no": "20272119",
+     "status": "在读"
+    },
+    {
+     "id": "1on4ynm3",
+     "name": "郑子墨",
+     "no": "20272120",
+     "status": "在读"
+    },
+    {
+     "id": "n3x1jerg",
+     "name": "冯家豪",
+     "no": "20272121",
+     "status": "在读"
+    },
+    {
+     "id": "xucpjiec",
+     "name": "蒋嘉怡",
+     "no": "20272122",
+     "status": "在读"
+    },
+    {
+     "id": "qkan64v5",
+     "name": "严佳琪",
+     "no": "20272123",
+     "status": "在读"
+    },
+    {
+     "id": "3a31o74t",
+     "name": "戴嘉懿",
+     "no": "20272124",
+     "status": "在读"
+    },
+    {
+     "id": "h4h7d0jo",
+     "name": "孟书瑶",
+     "no": "20272125",
+     "status": "在读"
+    },
+    {
+     "id": "1oyyo6np",
+     "name": "萧婉清",
+     "no": "20272126",
+     "status": "在读"
+    },
+    {
+     "id": "aazml3be",
+     "name": "张梦琪",
+     "no": "20272127",
+     "status": "在读"
+    },
+    {
+     "id": "zixl4xgk",
+     "name": "袁嘉懿",
+     "no": "20272128",
+     "status": "在读"
+    },
+    {
+     "id": "799s6kah",
+     "name": "贺若曦",
+     "no": "20272129",
+     "status": "在读"
+    },
+    {
+     "id": "p83og9ol",
+     "name": "孔沐阳",
+     "no": "20272130",
+     "status": "在读"
+    },
+    {
+     "id": "4am9irlf",
+     "name": "吴书瑶",
+     "no": "20272131",
+     "status": "在读"
+    },
+    {
+     "id": "5igj1enp",
+     "name": "付子墨",
+     "no": "20272132",
+     "status": "在读"
+    },
+    {
+     "id": "lrsto4nu",
+     "name": "潘雅静",
+     "no": "20272133",
+     "status": "在读"
+    },
+    {
+     "id": "oct6zch6",
+     "name": "林宇轩",
+     "no": "20272134",
+     "status": "在读"
+    },
+    {
+     "id": "wicif9fv",
+     "name": "龚婉清",
+     "no": "20272135",
+     "status": "在读"
+    },
+    {
+     "id": "nivd3059",
+     "name": "顾诗涵",
+     "no": "20272136",
+     "status": "在读"
+    },
+    {
+     "id": "15lsfth2",
+     "name": "韦浩然",
+     "no": "20272137",
+     "status": "在读"
+    },
+    {
+     "id": "bfk0tte5",
+     "name": "唐亦然",
+     "no": "20272138",
+     "status": "在读"
+    },
+    {
+     "id": "wkrfrr83",
+     "name": "陈晚晴",
+     "no": "20272139",
+     "status": "在读"
+    },
+    {
+     "id": "aogecg8x",
+     "name": "薛晨曦",
+     "no": "20272140",
+     "status": "在读"
+    },
+    {
+     "id": "xkq0gfs3",
+     "name": "曾子墨",
+     "no": "20272141",
+     "status": "在读"
+    },
+    {
+     "id": "id369ls0",
+     "name": "戴晨曦",
+     "no": "20272142",
+     "status": "在读"
+    },
+    {
+     "id": "cv2q3v2s",
+     "name": "吴子昂",
+     "no": "20272143",
+     "status": "在读"
+    },
+    {
+     "id": "5exbk9ap",
+     "name": "汪子涵",
+     "no": "20272144",
+     "status": "在读"
+    },
+    {
+     "id": "v806l7vi",
+     "name": "朱晚晴",
+     "no": "20272145",
+     "status": "在读"
+    },
+    {
+     "id": "ih9tafrv",
+     "name": "林子墨",
+     "no": "20272146",
+     "status": "在读"
+    }
+   ],
+   "target": 70
+  }
+ ],
+ "exams": [
+  {
+   "id": "vy3b5uru",
+   "name": "2026 秋 · 摸底考试",
+   "subject": "数学",
+   "date": "2026-09-02",
+   "full": 100,
+   "pass": 60,
+   "excellent": 85,
+   "note": ""
+  },
+  {
+   "id": "necclsw9",
+   "name": "2026 秋 · 第一次月考",
+   "subject": "数学",
+   "date": "2026-09-18",
+   "full": 100,
+   "pass": 60,
+   "excellent": 85,
+   "note": ""
+  },
+  {
+   "id": "q4eyfgce",
+   "name": "2026 秋 · 单元测验",
+   "subject": "数学",
+   "date": "2026-10-03",
+   "full": 50,
+   "pass": 30,
+   "excellent": 43,
+   "note": ""
+  },
+  {
+   "id": "v3bkp293",
+   "name": "2026 秋 · 第二次月考",
+   "subject": "数学",
+   "date": "2026-10-16",
+   "full": 100,
+   "pass": 60,
+   "excellent": 85,
+   "note": ""
+  },
+  {
+   "id": "7p98jd87",
+   "name": "2026 秋 · 期中考试",
+   "subject": "数学",
+   "date": "2026-11-06",
+   "full": 100,
+   "pass": 60,
+   "excellent": 85,
+   "note": ""
+  },
+  {
+   "id": "e0hucbik",
+   "name": "2026 秋 · 第三次月考",
+   "subject": "数学",
+   "date": "2026-11-20",
+   "full": 100,
+   "pass": 60,
+   "excellent": 85,
+   "note": ""
+  },
+  {
+   "id": "c2i3jd3i",
+   "name": "2026 秋 · 第一次周测（数学）",
+   "subject": "数学",
+   "date": "2026-12-03",
+   "full": 100,
+   "pass": 60,
+   "excellent": 85,
+   "note": ""
+  },
+  {
+   "id": "prdzyimk",
+   "name": "2026 秋 · 第二次周测（数学）",
+   "subject": "数学",
+   "date": "2026-12-03",
+   "full": 100,
+   "pass": 60,
+   "excellent": 85,
+   "note": ""
+  },
+  {
+   "id": "aivycbmj",
+   "name": "2026 秋 · 第三次周测（数学）",
+   "subject": "数学",
+   "date": "2026-12-03",
+   "full": 100,
+   "pass": 60,
+   "excellent": 85,
+   "note": ""
+  }
+ ],
+ "scores": {
+  "vy3b5uru": {
+   "bvi2aiu6": {
+    "v": 88,
+    "absent": false,
+    "note": ""
+   },
+   "c506uxkb": {
+    "v": 58,
+    "absent": false,
+    "note": ""
+   },
+   "ujv4oand": {
+    "v": 68,
+    "absent": false,
+    "note": ""
+   },
+   "2jq5svoa": {
+    "v": 57,
+    "absent": false,
+    "note": ""
+   },
+   "qk05ifhh": {
+    "v": 78,
+    "absent": false,
+    "note": ""
+   },
+   "58oo45vk": {
+    "v": 82,
+    "absent": false,
+    "note": ""
+   },
+   "mdyc39ji": {
+    "v": 82,
+    "absent": false,
+    "note": ""
+   },
+   "fst9lvzu": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "cady6zm0": {
+    "v": 89,
+    "absent": false,
+    "note": ""
+   },
+   "xqc4l5l5": {
+    "v": 81,
+    "absent": false,
+    "note": ""
+   },
+   "tt5jxza8": {
+    "v": 83,
+    "absent": false,
+    "note": ""
+   },
+   "gh35znqu": {
+    "v": 73,
+    "absent": false,
+    "note": ""
+   },
+   "gxpl06y0": {
+    "v": 79,
+    "absent": false,
+    "note": ""
+   },
+   "91hmu5xr": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "nl7xnjya": {
+    "v": 48,
+    "absent": false,
+    "note": ""
+   },
+   "fi68opaa": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "jcqdlwcc": {
+    "v": 61,
+    "absent": false,
+    "note": ""
+   },
+   "8p26kvt1": {
+    "v": 73,
+    "absent": false,
+    "note": ""
+   },
+   "7nx30r5c": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "p8p0lxb1": {
+    "v": 82,
+    "absent": false,
+    "note": ""
+   },
+   "061bxexf": {
+    "v": 57,
+    "absent": false,
+    "note": ""
+   },
+   "9nag1bl4": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "ai8iw33l": {
+    "v": 89,
+    "absent": false,
+    "note": ""
+   },
+   "n6vvb4cy": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "scvmh7tr": {
+    "v": 81,
+    "absent": false,
+    "note": ""
+   },
+   "9isw4cqq": {
+    "v": 69,
+    "absent": false,
+    "note": ""
+   },
+   "atvz9l78": {
+    "v": 68,
+    "absent": false,
+    "note": ""
+   },
+   "y81bp97j": {
+    "v": 91,
+    "absent": false,
+    "note": ""
+   },
+   "0okf20wf": {
+    "v": 71,
+    "absent": false,
+    "note": ""
+   },
+   "20ahzi1x": {
+    "v": 75,
+    "absent": false,
+    "note": ""
+   },
+   "xpt8k34b": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "307q66ka": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "m06f12my": {
+    "v": 75,
+    "absent": false,
+    "note": ""
+   },
+   "12az3p1z": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "zso964m0": {
+    "v": 66,
+    "absent": false,
+    "note": ""
+   },
+   "s150c3h2": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "h453a55c": {
+    "v": 79,
+    "absent": false,
+    "note": ""
+   },
+   "a9s23zii": {
+    "v": 54,
+    "absent": false,
+    "note": ""
+   },
+   "v1bztlef": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "975tmuq2": {
+    "v": 87,
+    "absent": false,
+    "note": ""
+   },
+   "oo6ibh0v": {
+    "v": 100,
+    "absent": false,
+    "note": ""
+   },
+   "4w5wjvog": {
+    "v": 84,
+    "absent": false
+   },
+   "0cbezg8v": {
+    "v": 67,
+    "absent": false
+   },
+   "n9jpoei1": {
+    "v": 72,
+    "absent": false
+   },
+   "qfutsu1y": {
+    "v": 86,
+    "absent": false
+   },
+   "5qtejngg": {
+    "v": 65,
+    "absent": false
+   },
+   "p45irgon": {
+    "v": 57,
+    "absent": false
+   },
+   "gu3a5eul": {
+    "v": 62,
+    "absent": false
+   },
+   "34qhv7bv": {
+    "absent": true,
+    "v": null
+   },
+   "kma2enbn": {
+    "v": 43,
+    "absent": false
+   },
+   "t5rem9ay": {
+    "v": 81,
+    "absent": false
+   },
+   "8wjfkbvu": {
+    "v": 74,
+    "absent": false
+   },
+   "610ki54n": {
+    "v": 70,
+    "absent": false
+   },
+   "j5q80za7": {
+    "v": 33,
+    "absent": false
+   },
+   "xrrrppk4": {
+    "v": 64,
+    "absent": false
+   },
+   "4fjmpwqh": {
+    "v": 68,
+    "absent": false
+   },
+   "930cnu55": {
+    "v": 72,
+    "absent": false
+   },
+   "l8ncxcsq": {
+    "v": 58,
+    "absent": false
+   },
+   "wdwc3ejr": {
+    "v": 47,
+    "absent": false
+   },
+   "gu9fdcuz": {
+    "v": 81,
+    "absent": false
+   },
+   "agkditnr": {
+    "v": 68,
+    "absent": false
+   },
+   "exab3fzp": {
+    "v": 71,
+    "absent": false
+   },
+   "1w07pb1h": {
+    "v": 68,
+    "absent": false
+   },
+   "00dmr0b1": {
+    "v": 75,
+    "absent": false
+   },
+   "gxkgz85i": {
+    "v": 64,
+    "absent": false
+   },
+   "jvtpao9o": {
+    "v": 67,
+    "absent": false
+   },
+   "bo8684uo": {
+    "v": 62,
+    "absent": false
+   },
+   "j2qrm2si": {
+    "v": 79,
+    "absent": false
+   },
+   "d4oqp38v": {
+    "v": 65,
+    "absent": false
+   },
+   "777hdozh": {
+    "v": 55,
+    "absent": false
+   },
+   "m6is2ma3": {
+    "v": 78,
+    "absent": false
+   },
+   "x5ztj0pz": {
+    "v": 77,
+    "absent": false
+   },
+   "jvqgb2xr": {
+    "v": 80,
+    "absent": false
+   },
+   "ln4clxmn": {
+    "v": 95,
+    "absent": false
+   },
+   "jlfk13mr": {
+    "v": 77,
+    "absent": false
+   },
+   "arj99bt1": {
+    "v": 81,
+    "absent": false
+   },
+   "exajc987": {
+    "v": 70,
+    "absent": false
+   },
+   "yzij08hq": {
+    "v": 58,
+    "absent": false
+   },
+   "xclvc7sr": {
+    "v": 70,
+    "absent": false
+   },
+   "iqn12qtk": {
+    "v": 74,
+    "absent": false
+   },
+   "prnsd1ky": {
+    "v": 85,
+    "absent": false
+   },
+   "17mjq011": {
+    "v": 68,
+    "absent": false
+   },
+   "g1k4hh74": {
+    "v": 65,
+    "absent": false
+   },
+   "5dz5h52q": {
+    "v": 81,
+    "absent": false
+   },
+   "gkntmtyy": {
+    "v": 87,
+    "absent": false
+   },
+   "qo6akxmi": {
+    "v": 71,
+    "absent": false
+   },
+   "0c98uj9j": {
+    "v": 68,
+    "absent": false
+   },
+   "qendxmb3": {
+    "v": 94,
+    "absent": false
+   },
+   "0c79d2bl": {
+    "v": 51,
+    "absent": false
+   },
+   "hm8b1dyi": {
+    "v": 89,
+    "absent": false
+   },
+   "u2rx9ysz": {
+    "v": 80,
+    "absent": false
+   },
+   "0njn599e": {
+    "v": 64,
+    "absent": false
+   },
+   "g8m5bxbg": {
+    "v": 72,
+    "absent": false
+   },
+   "sk0zfkhq": {
+    "v": 79,
+    "absent": false
+   },
+   "dqtayxzr": {
+    "v": 78,
+    "absent": false
+   },
+   "6e0bzw3g": {
+    "v": 72,
+    "absent": false
+   },
+   "h7fkqxd9": {
+    "v": 85,
+    "absent": false
+   },
+   "dwpzwk2w": {
+    "v": 67,
+    "absent": false
+   },
+   "dntngylh": {
+    "v": 75,
+    "absent": false
+   },
+   "tqvequ3y": {
+    "v": 89,
+    "absent": false
+   },
+   "8niie7l4": {
+    "v": 71,
+    "absent": false
+   },
+   "tbq1uaak": {
+    "v": 89,
+    "absent": false
+   },
+   "q3p7fx00": {
+    "v": 81,
+    "absent": false
+   },
+   "333qg07o": {
+    "v": 82,
+    "absent": false
+   },
+   "r5jz9jk2": {
+    "v": 64,
+    "absent": false
+   },
+   "vglj9vuf": {
+    "v": 82,
+    "absent": false
+   },
+   "w3ggzoct": {
+    "v": 85,
+    "absent": false
+   },
+   "m1nnl8y2": {
+    "v": 73,
+    "absent": false
+   },
+   "urpc6420": {
+    "v": 76,
+    "absent": false
+   },
+   "miig5rj4": {
+    "absent": true,
+    "v": null
+   },
+   "qbqmug9x": {
+    "v": 73,
+    "absent": false
+   },
+   "5tk9go0k": {
+    "v": 58,
+    "absent": false
+   },
+   "yb32n5m1": {
+    "v": 71,
+    "absent": false
+   },
+   "yyif4x90": {
+    "v": 86,
+    "absent": false
+   },
+   "mhvdss53": {
+    "v": 92,
+    "absent": false
+   },
+   "zbf3e2xc": {
+    "v": 46,
+    "absent": false
+   },
+   "agvcofmj": {
+    "v": 69,
+    "absent": false
+   },
+   "7f98akv6": {
+    "v": 59,
+    "absent": false
+   },
+   "whjd43j1": {
+    "v": 67,
+    "absent": false
+   },
+   "e2835gva": {
+    "v": 73,
+    "absent": false
+   },
+   "k4e3zr9f": {
+    "v": 78,
+    "absent": false
+   },
+   "3id6os0c": {
+    "v": 52,
+    "absent": false
+   },
+   "okyf06zg": {
+    "v": 61,
+    "absent": false
+   },
+   "pjpjyn24": {
+    "v": 66,
+    "absent": false
+   },
+   "ct94sezk": {
+    "v": 92,
+    "absent": false
+   },
+   "lhgeqgfd": {
+    "v": 74,
+    "absent": false
+   },
+   "oue1iyyy": {
+    "v": 87,
+    "absent": false
+   },
+   "c6cdd4au": {
+    "v": 69,
+    "absent": false
+   },
+   "r85jjo52": {
+    "v": 75,
+    "absent": false
+   },
+   "6rxrsxpu": {
+    "v": 75,
+    "absent": false
+   },
+   "qcfqribd": {
+    "v": 93,
+    "absent": false
+   },
+   "oaprxyd4": {
+    "v": 63,
+    "absent": false
+   },
+   "shn3kp9b": {
+    "v": 72,
+    "absent": false
+   },
+   "eq22kun6": {
+    "v": 73,
+    "absent": false
+   },
+   "sd45zsy0": {
+    "v": 83,
+    "absent": false
+   },
+   "13zcg1mw": {
+    "v": 93,
+    "absent": false
+   },
+   "8nqdrefn": {
+    "v": 70,
+    "absent": false
+   },
+   "6ymolfnx": {
+    "v": 66,
+    "absent": false
+   },
+   "js4gix0a": {
+    "v": 62,
+    "absent": false
+   },
+   "07e5fsxc": {
+    "v": 63,
+    "absent": false
+   },
+   "gs8y1kg2": {
+    "v": 66,
+    "absent": false
+   },
+   "cuj414zo": {
+    "v": 55,
+    "absent": false
+   },
+   "onyi1apn": {
+    "v": 64,
+    "absent": false
+   },
+   "9hwtl4e0": {
+    "v": 74,
+    "absent": false
+   },
+   "62610lgg": {
+    "v": 81,
+    "absent": false
+   },
+   "wuagti88": {
+    "v": 67,
+    "absent": false
+   },
+   "fxks5zv3": {
+    "v": 67,
+    "absent": false
+   },
+   "r1fiz91v": {
+    "v": 54,
+    "absent": false
+   },
+   "1on4ynm3": {
+    "v": 74,
+    "absent": false
+   },
+   "n3x1jerg": {
+    "v": 81,
+    "absent": false
+   },
+   "xucpjiec": {
+    "v": 65,
+    "absent": false
+   },
+   "qkan64v5": {
+    "v": 58,
+    "absent": false
+   },
+   "3a31o74t": {
+    "absent": true,
+    "v": null
+   },
+   "h4h7d0jo": {
+    "v": 88,
+    "absent": false
+   },
+   "1oyyo6np": {
+    "v": 74,
+    "absent": false
+   },
+   "aazml3be": {
+    "v": 77,
+    "absent": false
+   },
+   "zixl4xgk": {
+    "v": 63,
+    "absent": false
+   },
+   "799s6kah": {
+    "v": 54,
+    "absent": false
+   },
+   "p83og9ol": {
+    "v": 71,
+    "absent": false
+   },
+   "4am9irlf": {
+    "v": 76,
+    "absent": false
+   },
+   "5igj1enp": {
+    "v": 85,
+    "absent": false
+   },
+   "lrsto4nu": {
+    "v": 90,
+    "absent": false
+   },
+   "oct6zch6": {
+    "v": 69,
+    "absent": false
+   },
+   "wicif9fv": {
+    "v": 50,
+    "absent": false
+   },
+   "nivd3059": {
+    "v": 66,
+    "absent": false
+   },
+   "15lsfth2": {
+    "v": 91,
+    "absent": false
+   },
+   "bfk0tte5": {
+    "v": 77,
+    "absent": false
+   },
+   "wkrfrr83": {
+    "v": 76,
+    "absent": false
+   },
+   "aogecg8x": {
+    "v": 75,
+    "absent": false
+   },
+   "xkq0gfs3": {
+    "v": 66,
+    "absent": false
+   },
+   "id369ls0": {
+    "v": 75,
+    "absent": false
+   },
+   "cv2q3v2s": {
+    "v": 54,
+    "absent": false
+   },
+   "5exbk9ap": {
+    "v": 54,
+    "absent": false
+   },
+   "v806l7vi": {
+    "v": 77,
+    "absent": false
+   },
+   "ih9tafrv": {
+    "v": 85,
+    "absent": false
+   }
+  },
+  "necclsw9": {
+   "bvi2aiu6": {
+    "v": 81,
+    "absent": false,
+    "note": ""
+   },
+   "c506uxkb": {
+    "v": 65,
+    "absent": false,
+    "note": ""
+   },
+   "ujv4oand": {
+    "v": 65,
+    "absent": false,
+    "note": ""
+   },
+   "2jq5svoa": {
+    "v": 45,
+    "absent": false,
+    "note": ""
+   },
+   "qk05ifhh": {
+    "v": 71,
+    "absent": false,
+    "note": ""
+   },
+   "58oo45vk": {
+    "v": 75,
+    "absent": false,
+    "note": ""
+   },
+   "mdyc39ji": {
+    "v": 82,
+    "absent": false,
+    "note": ""
+   },
+   "fst9lvzu": {
+    "v": 86,
+    "absent": false,
+    "note": ""
+   },
+   "cady6zm0": {
+    "v": 86,
+    "absent": false,
+    "note": ""
+   },
+   "xqc4l5l5": {
+    "v": 86,
+    "absent": false,
+    "note": ""
+   },
+   "tt5jxza8": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "gh35znqu": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "gxpl06y0": {
+    "v": 78,
+    "absent": false,
+    "note": ""
+   },
+   "91hmu5xr": {
+    "v": 73,
+    "absent": false,
+    "note": ""
+   },
+   "nl7xnjya": {
+    "v": 58,
+    "absent": false,
+    "note": ""
+   },
+   "fi68opaa": {
+    "v": 85,
+    "absent": false,
+    "note": ""
+   },
+   "jcqdlwcc": {
+    "v": 66,
+    "absent": false,
+    "note": ""
+   },
+   "8p26kvt1": {
+    "v": 71,
+    "absent": false,
+    "note": ""
+   },
+   "7nx30r5c": {
+    "v": 76,
+    "absent": false,
+    "note": ""
+   },
+   "p8p0lxb1": {
+    "v": 84,
+    "absent": false,
+    "note": ""
+   },
+   "061bxexf": {
+    "v": 59,
+    "absent": false,
+    "note": ""
+   },
+   "9nag1bl4": {
+    "v": 63,
+    "absent": false,
+    "note": ""
+   },
+   "ai8iw33l": {
+    "v": 87,
+    "absent": false,
+    "note": ""
+   },
+   "n6vvb4cy": {
+    "v": 85,
+    "absent": false,
+    "note": ""
+   },
+   "scvmh7tr": {
+    "v": 92,
+    "absent": false,
+    "note": ""
+   },
+   "9isw4cqq": {
+    "v": 68,
+    "absent": false,
+    "note": ""
+   },
+   "atvz9l78": {
+    "v": 68,
+    "absent": false,
+    "note": ""
+   },
+   "y81bp97j": {
+    "v": 88,
+    "absent": false,
+    "note": ""
+   },
+   "0okf20wf": {
+    "v": 68,
+    "absent": false,
+    "note": ""
+   },
+   "20ahzi1x": {
+    "v": 60,
+    "absent": false,
+    "note": ""
+   },
+   "xpt8k34b": {
+    "v": 82,
+    "absent": false,
+    "note": ""
+   },
+   "307q66ka": {
+    "v": 86,
+    "absent": false,
+    "note": ""
+   },
+   "m06f12my": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "12az3p1z": {
+    "v": 70,
+    "absent": false,
+    "note": ""
+   },
+   "zso964m0": {
+    "v": 62,
+    "absent": false,
+    "note": ""
+   },
+   "s150c3h2": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "h453a55c": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "a9s23zii": {
+    "v": 52,
+    "absent": false,
+    "note": ""
+   },
+   "v1bztlef": {
+    "v": 70,
+    "absent": false,
+    "note": ""
+   },
+   "975tmuq2": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "oo6ibh0v": {
+    "v": 97,
+    "absent": false,
+    "note": ""
+   },
+   "4w5wjvog": {
+    "v": 72,
+    "absent": false
+   },
+   "0cbezg8v": {
+    "v": 62,
+    "absent": false
+   },
+   "n9jpoei1": {
+    "v": 68,
+    "absent": false
+   },
+   "qfutsu1y": {
+    "v": 85,
+    "absent": false
+   },
+   "5qtejngg": {
+    "v": 64,
+    "absent": false
+   },
+   "p45irgon": {
+    "v": 57,
+    "absent": false
+   },
+   "gu3a5eul": {
+    "v": 56,
+    "absent": false
+   },
+   "34qhv7bv": {
+    "v": 86,
+    "absent": false
+   },
+   "kma2enbn": {
+    "v": 36,
+    "absent": false
+   },
+   "t5rem9ay": {
+    "v": 78,
+    "absent": false
+   },
+   "8wjfkbvu": {
+    "v": 82,
+    "absent": false
+   },
+   "610ki54n": {
+    "v": 73,
+    "absent": false
+   },
+   "j5q80za7": {
+    "v": 36,
+    "absent": false
+   },
+   "xrrrppk4": {
+    "v": 69,
+    "absent": false
+   },
+   "4fjmpwqh": {
+    "v": 65,
+    "absent": false
+   },
+   "930cnu55": {
+    "v": 77,
+    "absent": false
+   },
+   "l8ncxcsq": {
+    "v": 62,
+    "absent": false
+   },
+   "wdwc3ejr": {
+    "v": 45,
+    "absent": false
+   },
+   "gu9fdcuz": {
+    "v": 83,
+    "absent": false
+   },
+   "agkditnr": {
+    "v": 69,
+    "absent": false
+   },
+   "exab3fzp": {
+    "v": 71,
+    "absent": false
+   },
+   "1w07pb1h": {
+    "v": 62,
+    "absent": false
+   },
+   "00dmr0b1": {
+    "v": 71,
+    "absent": false
+   },
+   "gxkgz85i": {
+    "v": 65,
+    "absent": false
+   },
+   "jvtpao9o": {
+    "v": 65,
+    "absent": false
+   },
+   "bo8684uo": {
+    "v": 63,
+    "absent": false
+   },
+   "j2qrm2si": {
+    "v": 73,
+    "absent": false
+   },
+   "d4oqp38v": {
+    "v": 66,
+    "absent": false
+   },
+   "777hdozh": {
+    "v": 62,
+    "absent": false
+   },
+   "m6is2ma3": {
+    "v": 68,
+    "absent": false
+   },
+   "x5ztj0pz": {
+    "v": 78,
+    "absent": false
+   },
+   "jvqgb2xr": {
+    "v": 78,
+    "absent": false
+   },
+   "ln4clxmn": {
+    "v": 95,
+    "absent": false
+   },
+   "jlfk13mr": {
+    "v": 78,
+    "absent": false
+   },
+   "arj99bt1": {
+    "v": 78,
+    "absent": false
+   },
+   "exajc987": {
+    "v": 71,
+    "absent": false
+   },
+   "yzij08hq": {
+    "v": 54,
+    "absent": false
+   },
+   "xclvc7sr": {
+    "v": 70,
+    "absent": false
+   },
+   "iqn12qtk": {
+    "v": 74,
+    "absent": false
+   },
+   "prnsd1ky": {
+    "v": 84,
+    "absent": false
+   },
+   "17mjq011": {
+    "v": 71,
+    "absent": false
+   },
+   "g1k4hh74": {
+    "v": 67,
+    "absent": false
+   },
+   "5dz5h52q": {
+    "v": 84,
+    "absent": false
+   },
+   "gkntmtyy": {
+    "v": 81,
+    "absent": false
+   },
+   "qo6akxmi": {
+    "v": 71,
+    "absent": false
+   },
+   "0c98uj9j": {
+    "v": 73,
+    "absent": false
+   },
+   "qendxmb3": {
+    "v": 91,
+    "absent": false
+   },
+   "0c79d2bl": {
+    "v": 51,
+    "absent": false
+   },
+   "hm8b1dyi": {
+    "v": 98,
+    "absent": false
+   },
+   "u2rx9ysz": {
+    "v": 92,
+    "absent": false
+   },
+   "0njn599e": {
+    "v": 56,
+    "absent": false
+   },
+   "g8m5bxbg": {
+    "v": 69,
+    "absent": false
+   },
+   "sk0zfkhq": {
+    "v": 79,
+    "absent": false
+   },
+   "dqtayxzr": {
+    "v": 77,
+    "absent": false
+   },
+   "6e0bzw3g": {
+    "v": 75,
+    "absent": false
+   },
+   "h7fkqxd9": {
+    "v": 80,
+    "absent": false
+   },
+   "dwpzwk2w": {
+    "v": 65,
+    "absent": false
+   },
+   "dntngylh": {
+    "v": 67,
+    "absent": false
+   },
+   "tqvequ3y": {
+    "v": 89,
+    "absent": false
+   },
+   "8niie7l4": {
+    "absent": true,
+    "v": null
+   },
+   "tbq1uaak": {
+    "v": 91,
+    "absent": false
+   },
+   "q3p7fx00": {
+    "v": 83,
+    "absent": false
+   },
+   "333qg07o": {
+    "v": 78,
+    "absent": false
+   },
+   "r5jz9jk2": {
+    "v": 66,
+    "absent": false
+   },
+   "vglj9vuf": {
+    "v": 76,
+    "absent": false
+   },
+   "w3ggzoct": {
+    "v": 86,
+    "absent": false
+   },
+   "m1nnl8y2": {
+    "v": 71,
+    "absent": false
+   },
+   "urpc6420": {
+    "v": 79,
+    "absent": false
+   },
+   "miig5rj4": {
+    "v": 69,
+    "absent": false
+   },
+   "qbqmug9x": {
+    "v": 69,
+    "absent": false
+   },
+   "5tk9go0k": {
+    "v": 56,
+    "absent": false
+   },
+   "yb32n5m1": {
+    "v": 80,
+    "absent": false
+   },
+   "yyif4x90": {
+    "v": 79,
+    "absent": false
+   },
+   "mhvdss53": {
+    "v": 86,
+    "absent": false
+   },
+   "zbf3e2xc": {
+    "v": 50,
+    "absent": false
+   },
+   "agvcofmj": {
+    "v": 70,
+    "absent": false
+   },
+   "7f98akv6": {
+    "v": 64,
+    "absent": false
+   },
+   "whjd43j1": {
+    "v": 59,
+    "absent": false
+   },
+   "e2835gva": {
+    "v": 65,
+    "absent": false
+   },
+   "k4e3zr9f": {
+    "v": 81,
+    "absent": false
+   },
+   "3id6os0c": {
+    "v": 49,
+    "absent": false
+   },
+   "okyf06zg": {
+    "v": 61,
+    "absent": false
+   },
+   "pjpjyn24": {
+    "v": 66,
+    "absent": false
+   },
+   "ct94sezk": {
+    "v": 86,
+    "absent": false
+   },
+   "lhgeqgfd": {
+    "v": 72,
+    "absent": false
+   },
+   "oue1iyyy": {
+    "absent": true,
+    "v": null
+   },
+   "c6cdd4au": {
+    "v": 64,
+    "absent": false
+   },
+   "r85jjo52": {
+    "v": 77,
+    "absent": false
+   },
+   "6rxrsxpu": {
+    "v": 73,
+    "absent": false
+   },
+   "qcfqribd": {
+    "v": 95,
+    "absent": false
+   },
+   "oaprxyd4": {
+    "absent": true,
+    "v": null
+   },
+   "shn3kp9b": {
+    "v": 76,
+    "absent": false
+   },
+   "eq22kun6": {
+    "v": 76,
+    "absent": false
+   },
+   "sd45zsy0": {
+    "v": 77,
+    "absent": false
+   },
+   "13zcg1mw": {
+    "v": 90,
+    "absent": false
+   },
+   "8nqdrefn": {
+    "v": 79,
+    "absent": false
+   },
+   "6ymolfnx": {
+    "v": 63,
+    "absent": false
+   },
+   "js4gix0a": {
+    "v": 68,
+    "absent": false
+   },
+   "07e5fsxc": {
+    "v": 71,
+    "absent": false
+   },
+   "gs8y1kg2": {
+    "v": 65,
+    "absent": false
+   },
+   "cuj414zo": {
+    "v": 56,
+    "absent": false
+   },
+   "onyi1apn": {
+    "v": 62,
+    "absent": false
+   },
+   "9hwtl4e0": {
+    "v": 74,
+    "absent": false
+   },
+   "62610lgg": {
+    "v": 82,
+    "absent": false
+   },
+   "wuagti88": {
+    "v": 66,
+    "absent": false
+   },
+   "fxks5zv3": {
+    "v": 67,
+    "absent": false
+   },
+   "r1fiz91v": {
+    "v": 59,
+    "absent": false
+   },
+   "1on4ynm3": {
+    "v": 81,
+    "absent": false
+   },
+   "n3x1jerg": {
+    "v": 89,
+    "absent": false
+   },
+   "xucpjiec": {
+    "v": 74,
+    "absent": false
+   },
+   "qkan64v5": {
+    "v": 61,
+    "absent": false
+   },
+   "3a31o74t": {
+    "v": 61,
+    "absent": false
+   },
+   "h4h7d0jo": {
+    "v": 85,
+    "absent": false
+   },
+   "1oyyo6np": {
+    "v": 75,
+    "absent": false
+   },
+   "aazml3be": {
+    "v": 73,
+    "absent": false
+   },
+   "zixl4xgk": {
+    "v": 61,
+    "absent": false
+   },
+   "799s6kah": {
+    "v": 51,
+    "absent": false
+   },
+   "p83og9ol": {
+    "v": 68,
+    "absent": false
+   },
+   "4am9irlf": {
+    "v": 76,
+    "absent": false
+   },
+   "5igj1enp": {
+    "v": 86,
+    "absent": false
+   },
+   "lrsto4nu": {
+    "v": 87,
+    "absent": false
+   },
+   "oct6zch6": {
+    "v": 75,
+    "absent": false
+   },
+   "wicif9fv": {
+    "v": 56,
+    "absent": false
+   },
+   "nivd3059": {
+    "v": 77,
+    "absent": false
+   },
+   "15lsfth2": {
+    "v": 91,
+    "absent": false
+   },
+   "bfk0tte5": {
+    "v": 76,
+    "absent": false
+   },
+   "wkrfrr83": {
+    "v": 80,
+    "absent": false
+   },
+   "aogecg8x": {
+    "v": 71,
+    "absent": false
+   },
+   "xkq0gfs3": {
+    "v": 63,
+    "absent": false
+   },
+   "id369ls0": {
+    "v": 76,
+    "absent": false
+   },
+   "cv2q3v2s": {
+    "v": 53,
+    "absent": false
+   },
+   "5exbk9ap": {
+    "v": 51,
+    "absent": false
+   },
+   "v806l7vi": {
+    "v": 78,
+    "absent": false
+   },
+   "ih9tafrv": {
+    "v": 86,
+    "absent": false
+   }
+  },
+  "q4eyfgce": {
+   "bvi2aiu6": {
+    "v": 40,
+    "absent": false,
+    "note": ""
+   },
+   "c506uxkb": {
+    "v": 32,
+    "absent": false,
+    "note": ""
+   },
+   "ujv4oand": {
+    "v": 30,
+    "absent": false,
+    "note": ""
+   },
+   "2jq5svoa": {
+    "v": 31,
+    "absent": false,
+    "note": ""
+   },
+   "qk05ifhh": {
+    "v": 37,
+    "absent": false,
+    "note": ""
+   },
+   "58oo45vk": {
+    "v": 38,
+    "absent": false,
+    "note": ""
+   },
+   "mdyc39ji": {
+    "v": 38,
+    "absent": false,
+    "note": ""
+   },
+   "fst9lvzu": {
+    "v": 40,
+    "absent": false,
+    "note": ""
+   },
+   "cady6zm0": {
+    "v": 42,
+    "absent": false,
+    "note": ""
+   },
+   "xqc4l5l5": {
+    "v": 44,
+    "absent": false,
+    "note": ""
+   },
+   "tt5jxza8": {
+    "v": 41,
+    "absent": false,
+    "note": ""
+   },
+   "gh35znqu": {
+    "v": 38,
+    "absent": false,
+    "note": ""
+   },
+   "gxpl06y0": {
+    "v": 38,
+    "absent": false,
+    "note": ""
+   },
+   "91hmu5xr": {
+    "v": 43,
+    "absent": false,
+    "note": ""
+   },
+   "nl7xnjya": {
+    "v": 27,
+    "absent": false,
+    "note": ""
+   },
+   "fi68opaa": {
+    "v": 42,
+    "absent": false,
+    "note": ""
+   },
+   "jcqdlwcc": {
+    "v": 35,
+    "absent": false,
+    "note": ""
+   },
+   "8p26kvt1": {
+    "v": 39,
+    "absent": false,
+    "note": ""
+   },
+   "7nx30r5c": {
+    "v": 36,
+    "absent": false,
+    "note": ""
+   },
+   "p8p0lxb1": {
+    "v": 48,
+    "absent": false,
+    "note": ""
+   },
+   "061bxexf": {
+    "v": 32,
+    "absent": false,
+    "note": ""
+   },
+   "9nag1bl4": {
+    "v": 28,
+    "absent": false,
+    "note": ""
+   },
+   "ai8iw33l": {
+    "v": 41,
+    "absent": false,
+    "note": ""
+   },
+   "n6vvb4cy": {
+    "v": 45,
+    "absent": false,
+    "note": ""
+   },
+   "scvmh7tr": {
+    "v": 42,
+    "absent": false,
+    "note": ""
+   },
+   "9isw4cqq": {
+    "v": 33,
+    "absent": false,
+    "note": ""
+   },
+   "atvz9l78": {
+    "v": 36,
+    "absent": false,
+    "note": ""
+   },
+   "y81bp97j": {
+    "v": 44,
+    "absent": false,
+    "note": ""
+   },
+   "0okf20wf": {
+    "v": 35,
+    "absent": false,
+    "note": ""
+   },
+   "20ahzi1x": {
+    "v": 36,
+    "absent": false,
+    "note": ""
+   },
+   "xpt8k34b": {
+    "v": 38,
+    "absent": false,
+    "note": ""
+   },
+   "307q66ka": {
+    "v": 43,
+    "absent": false,
+    "note": ""
+   },
+   "m06f12my": {
+    "v": 32,
+    "absent": false,
+    "note": ""
+   },
+   "12az3p1z": {
+    "v": 35,
+    "absent": false,
+    "note": ""
+   },
+   "zso964m0": {
+    "v": 32,
+    "absent": false,
+    "note": ""
+   },
+   "s150c3h2": {
+    "v": 40,
+    "absent": false,
+    "note": ""
+   },
+   "h453a55c": {
+    "v": 42,
+    "absent": false,
+    "note": ""
+   },
+   "a9s23zii": {
+    "v": 28,
+    "absent": false,
+    "note": ""
+   },
+   "v1bztlef": {
+    "v": 38,
+    "absent": false,
+    "note": ""
+   },
+   "975tmuq2": {
+    "v": 39,
+    "absent": false,
+    "note": ""
+   },
+   "oo6ibh0v": {
+    "v": 50,
+    "absent": false,
+    "note": ""
+   },
+   "4w5wjvog": {
+    "v": 42,
+    "absent": false
+   },
+   "0cbezg8v": {
+    "v": 32,
+    "absent": false
+   },
+   "n9jpoei1": {
+    "v": 36,
+    "absent": false
+   },
+   "qfutsu1y": {
+    "v": 39,
+    "absent": false
+   },
+   "5qtejngg": {
+    "v": 31,
+    "absent": false
+   },
+   "p45irgon": {
+    "v": 30,
+    "absent": false
+   },
+   "gu3a5eul": {
+    "v": 29,
+    "absent": false
+   },
+   "34qhv7bv": {
+    "v": 43,
+    "absent": false
+   },
+   "kma2enbn": {
+    "v": 23,
+    "absent": false
+   },
+   "t5rem9ay": {
+    "v": 37,
+    "absent": false
+   },
+   "8wjfkbvu": {
+    "v": 38,
+    "absent": false
+   },
+   "610ki54n": {
+    "v": 36,
+    "absent": false
+   },
+   "j5q80za7": {
+    "v": 16,
+    "absent": false
+   },
+   "xrrrppk4": {
+    "v": 33,
+    "absent": false
+   },
+   "4fjmpwqh": {
+    "v": 35,
+    "absent": false
+   },
+   "930cnu55": {
+    "v": 38,
+    "absent": false
+   },
+   "l8ncxcsq": {
+    "v": 33,
+    "absent": false
+   },
+   "wdwc3ejr": {
+    "v": 26,
+    "absent": false
+   },
+   "gu9fdcuz": {
+    "v": 38,
+    "absent": false
+   },
+   "agkditnr": {
+    "v": 36,
+    "absent": false
+   },
+   "exab3fzp": {
+    "v": 37,
+    "absent": false
+   },
+   "1w07pb1h": {
+    "v": 29,
+    "absent": false
+   },
+   "00dmr0b1": {
+    "v": 35,
+    "absent": false
+   },
+   "gxkgz85i": {
+    "v": 34,
+    "absent": false
+   },
+   "jvtpao9o": {
+    "v": 34,
+    "absent": false
+   },
+   "bo8684uo": {
+    "v": 31,
+    "absent": false
+   },
+   "j2qrm2si": {
+    "v": 39,
+    "absent": false
+   },
+   "d4oqp38v": {
+    "v": 32,
+    "absent": false
+   },
+   "777hdozh": {
+    "v": 31,
+    "absent": false
+   },
+   "m6is2ma3": {
+    "v": 34,
+    "absent": false
+   },
+   "x5ztj0pz": {
+    "v": 39,
+    "absent": false
+   },
+   "jvqgb2xr": {
+    "v": 39,
+    "absent": false
+   },
+   "ln4clxmn": {
+    "v": 46,
+    "absent": false
+   },
+   "jlfk13mr": {
+    "v": 38,
+    "absent": false
+   },
+   "arj99bt1": {
+    "v": 39,
+    "absent": false
+   },
+   "exajc987": {
+    "absent": true,
+    "v": null
+   },
+   "yzij08hq": {
+    "v": 29,
+    "absent": false
+   },
+   "xclvc7sr": {
+    "v": 35,
+    "absent": false
+   },
+   "iqn12qtk": {
+    "v": 39,
+    "absent": false
+   },
+   "prnsd1ky": {
+    "v": 43,
+    "absent": false
+   },
+   "17mjq011": {
+    "v": 33,
+    "absent": false
+   },
+   "g1k4hh74": {
+    "v": 33,
+    "absent": false
+   },
+   "5dz5h52q": {
+    "v": 39,
+    "absent": false
+   },
+   "gkntmtyy": {
+    "v": 44,
+    "absent": false
+   },
+   "qo6akxmi": {
+    "v": 35,
+    "absent": false
+   },
+   "0c98uj9j": {
+    "v": 33,
+    "absent": false
+   },
+   "qendxmb3": {
+    "v": 48,
+    "absent": false
+   },
+   "0c79d2bl": {
+    "v": 28,
+    "absent": false
+   },
+   "hm8b1dyi": {
+    "v": 47,
+    "absent": false
+   },
+   "u2rx9ysz": {
+    "v": 45,
+    "absent": false
+   },
+   "0njn599e": {
+    "v": 27,
+    "absent": false
+   },
+   "g8m5bxbg": {
+    "v": 36,
+    "absent": false
+   },
+   "sk0zfkhq": {
+    "v": 39,
+    "absent": false
+   },
+   "dqtayxzr": {
+    "v": 41,
+    "absent": false
+   },
+   "6e0bzw3g": {
+    "absent": true,
+    "v": null
+   },
+   "h7fkqxd9": {
+    "v": 41,
+    "absent": false
+   },
+   "dwpzwk2w": {
+    "v": 27,
+    "absent": false
+   },
+   "dntngylh": {
+    "v": 36,
+    "absent": false
+   },
+   "tqvequ3y": {
+    "v": 44,
+    "absent": false
+   },
+   "8niie7l4": {
+    "v": 34,
+    "absent": false
+   },
+   "tbq1uaak": {
+    "v": 45,
+    "absent": false
+   },
+   "q3p7fx00": {
+    "v": 42,
+    "absent": false
+   },
+   "333qg07o": {
+    "v": 40,
+    "absent": false
+   },
+   "r5jz9jk2": {
+    "v": 29,
+    "absent": false
+   },
+   "vglj9vuf": {
+    "v": 41,
+    "absent": false
+   },
+   "w3ggzoct": {
+    "v": 46,
+    "absent": false
+   },
+   "m1nnl8y2": {
+    "v": 33,
+    "absent": false
+   },
+   "urpc6420": {
+    "v": 34,
+    "absent": false
+   },
+   "miig5rj4": {
+    "v": 33,
+    "absent": false
+   },
+   "qbqmug9x": {
+    "v": 38,
+    "absent": false
+   },
+   "5tk9go0k": {
+    "v": 27,
+    "absent": false
+   },
+   "yb32n5m1": {
+    "v": 40,
+    "absent": false
+   },
+   "yyif4x90": {
+    "v": 40,
+    "absent": false
+   },
+   "mhvdss53": {
+    "v": 46,
+    "absent": false
+   },
+   "zbf3e2xc": {
+    "v": 25,
+    "absent": false
+   },
+   "7f98akv6": {
+    "v": 30,
+    "absent": false
+   },
+   "whjd43j1": {
+    "v": 31,
+    "absent": false
+   },
+   "e2835gva": {
+    "v": 35,
+    "absent": false
+   },
+   "k4e3zr9f": {
+    "v": 43,
+    "absent": false
+   },
+   "okyf06zg": {
+    "v": 29,
+    "absent": false
+   },
+   "pjpjyn24": {
+    "v": 33,
+    "absent": false
+   },
+   "ct94sezk": {
+    "v": 44,
+    "absent": false
+   },
+   "lhgeqgfd": {
+    "v": 34,
+    "absent": false
+   },
+   "oue1iyyy": {
+    "v": 42,
+    "absent": false
+   },
+   "c6cdd4au": {
+    "v": 29,
+    "absent": false
+   },
+   "r85jjo52": {
+    "v": 36,
+    "absent": false
+   },
+   "6rxrsxpu": {
+    "v": 37,
+    "absent": false
+   },
+   "qcfqribd": {
+    "absent": true,
+    "v": null
+   },
+   "oaprxyd4": {
+    "v": 34,
+    "absent": false
+   },
+   "shn3kp9b": {
+    "v": 35,
+    "absent": false
+   },
+   "eq22kun6": {
+    "v": 36,
+    "absent": false
+   },
+   "sd45zsy0": {
+    "v": 39,
+    "absent": false
+   },
+   "13zcg1mw": {
+    "v": 50,
+    "absent": false
+   },
+   "8nqdrefn": {
+    "v": 37,
+    "absent": false
+   },
+   "6ymolfnx": {
+    "v": 31,
+    "absent": false
+   },
+   "js4gix0a": {
+    "v": 32,
+    "absent": false
+   },
+   "07e5fsxc": {
+    "v": 30,
+    "absent": false
+   },
+   "cuj414zo": {
+    "v": 27,
+    "absent": false
+   },
+   "onyi1apn": {
+    "v": 32,
+    "absent": false
+   },
+   "9hwtl4e0": {
+    "v": 36,
+    "absent": false
+   },
+   "62610lgg": {
+    "v": 42,
+    "absent": false
+   },
+   "wuagti88": {
+    "v": 33,
+    "absent": false
+   },
+   "fxks5zv3": {
+    "v": 37,
+    "absent": false
+   },
+   "r1fiz91v": {
+    "v": 30,
+    "absent": false
+   },
+   "1on4ynm3": {
+    "v": 36,
+    "absent": false
+   },
+   "n3x1jerg": {
+    "v": 46,
+    "absent": false
+   },
+   "xucpjiec": {
+    "v": 36,
+    "absent": false
+   },
+   "qkan64v5": {
+    "v": 33,
+    "absent": false
+   },
+   "3a31o74t": {
+    "v": 29,
+    "absent": false
+   },
+   "h4h7d0jo": {
+    "v": 43,
+    "absent": false
+   },
+   "1oyyo6np": {
+    "v": 37,
+    "absent": false
+   },
+   "aazml3be": {
+    "v": 36,
+    "absent": false
+   },
+   "zixl4xgk": {
+    "v": 35,
+    "absent": false
+   },
+   "799s6kah": {
+    "v": 32,
+    "absent": false
+   },
+   "p83og9ol": {
+    "v": 35,
+    "absent": false
+   },
+   "4am9irlf": {
+    "v": 37,
+    "absent": false
+   },
+   "5igj1enp": {
+    "v": 41,
+    "absent": false
+   },
+   "lrsto4nu": {
+    "v": 39,
+    "absent": false
+   },
+   "oct6zch6": {
+    "v": 38,
+    "absent": false
+   },
+   "wicif9fv": {
+    "v": 25,
+    "absent": false
+   },
+   "nivd3059": {
+    "v": 39,
+    "absent": false
+   },
+   "15lsfth2": {
+    "v": 49,
+    "absent": false
+   },
+   "bfk0tte5": {
+    "v": 40,
+    "absent": false
+   },
+   "wkrfrr83": {
+    "v": 37,
+    "absent": false
+   },
+   "aogecg8x": {
+    "v": 33,
+    "absent": false
+   },
+   "xkq0gfs3": {
+    "v": 37,
+    "absent": false
+   },
+   "id369ls0": {
+    "v": 32,
+    "absent": false
+   },
+   "cv2q3v2s": {
+    "v": 27,
+    "absent": false
+   },
+   "5exbk9ap": {
+    "v": 29,
+    "absent": false
+   },
+   "v806l7vi": {
+    "v": 37,
+    "absent": false
+   },
+   "ih9tafrv": {
+    "v": 42,
+    "absent": false
+   }
+  },
+  "v3bkp293": {
+   "bvi2aiu6": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "c506uxkb": {
+    "v": 57,
+    "absent": false,
+    "note": ""
+   },
+   "ujv4oand": {
+    "v": null,
+    "absent": true,
+    "note": "病假"
+   },
+   "2jq5svoa": {
+    "v": 52,
+    "absent": false,
+    "note": ""
+   },
+   "qk05ifhh": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "58oo45vk": {
+    "v": 78,
+    "absent": false,
+    "note": ""
+   },
+   "mdyc39ji": {
+    "v": 75,
+    "absent": false,
+    "note": ""
+   },
+   "fst9lvzu": {
+    "v": null,
+    "absent": true,
+    "note": "病假"
+   },
+   "cady6zm0": {
+    "v": 84,
+    "absent": false,
+    "note": ""
+   },
+   "xqc4l5l5": {
+    "v": 86,
+    "absent": false,
+    "note": ""
+   },
+   "tt5jxza8": {
+    "v": 84,
+    "absent": false,
+    "note": ""
+   },
+   "gh35znqu": {
+    "v": 67,
+    "absent": false,
+    "note": ""
+   },
+   "gxpl06y0": {
+    "v": 78,
+    "absent": false,
+    "note": ""
+   },
+   "91hmu5xr": {
+    "v": 66,
+    "absent": false,
+    "note": ""
+   },
+   "nl7xnjya": {
+    "v": 40,
+    "absent": false,
+    "note": ""
+   },
+   "fi68opaa": {
+    "v": 86,
+    "absent": false,
+    "note": ""
+   },
+   "jcqdlwcc": {
+    "v": 58,
+    "absent": false,
+    "note": ""
+   },
+   "8p26kvt1": {
+    "v": 66,
+    "absent": false,
+    "note": ""
+   },
+   "7nx30r5c": {
+    "v": 76,
+    "absent": false,
+    "note": ""
+   },
+   "p8p0lxb1": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "061bxexf": {
+    "v": 64,
+    "absent": false,
+    "note": ""
+   },
+   "9nag1bl4": {
+    "v": 62,
+    "absent": false,
+    "note": ""
+   },
+   "ai8iw33l": {
+    "v": 75,
+    "absent": false,
+    "note": ""
+   },
+   "n6vvb4cy": {
+    "v": 81,
+    "absent": false,
+    "note": ""
+   },
+   "scvmh7tr": {
+    "v": 85,
+    "absent": false,
+    "note": ""
+   },
+   "9isw4cqq": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "atvz9l78": {
+    "v": 71,
+    "absent": false,
+    "note": ""
+   },
+   "y81bp97j": {
+    "v": 92,
+    "absent": false,
+    "note": ""
+   },
+   "0okf20wf": {
+    "v": 66,
+    "absent": false,
+    "note": ""
+   },
+   "20ahzi1x": {
+    "v": 58,
+    "absent": false,
+    "note": ""
+   },
+   "xpt8k34b": {
+    "v": 68,
+    "absent": false,
+    "note": ""
+   },
+   "307q66ka": {
+    "v": 84,
+    "absent": false,
+    "note": ""
+   },
+   "m06f12my": {
+    "v": 59,
+    "absent": false,
+    "note": ""
+   },
+   "12az3p1z": {
+    "v": 66,
+    "absent": false,
+    "note": ""
+   },
+   "zso964m0": {
+    "v": 58,
+    "absent": false,
+    "note": ""
+   },
+   "s150c3h2": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "h453a55c": {
+    "v": 84,
+    "absent": false,
+    "note": ""
+   },
+   "a9s23zii": {
+    "v": 47,
+    "absent": false,
+    "note": ""
+   },
+   "v1bztlef": {
+    "v": 67,
+    "absent": false,
+    "note": ""
+   },
+   "975tmuq2": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "oo6ibh0v": {
+    "v": 98,
+    "absent": false,
+    "note": ""
+   },
+   "4w5wjvog": {
+    "v": 77,
+    "absent": false
+   },
+   "0cbezg8v": {
+    "v": 61,
+    "absent": false
+   },
+   "n9jpoei1": {
+    "v": 65,
+    "absent": false
+   },
+   "qfutsu1y": {
+    "v": 70,
+    "absent": false
+   },
+   "5qtejngg": {
+    "v": 58,
+    "absent": false
+   },
+   "p45irgon": {
+    "v": 61,
+    "absent": false
+   },
+   "gu3a5eul": {
+    "v": 58,
+    "absent": false
+   },
+   "34qhv7bv": {
+    "v": 90,
+    "absent": false
+   },
+   "kma2enbn": {
+    "v": 39,
+    "absent": false
+   },
+   "t5rem9ay": {
+    "v": 79,
+    "absent": false
+   },
+   "8wjfkbvu": {
+    "v": 86,
+    "absent": false
+   },
+   "610ki54n": {
+    "v": 72,
+    "absent": false
+   },
+   "j5q80za7": {
+    "v": 28,
+    "absent": false
+   },
+   "xrrrppk4": {
+    "v": 72,
+    "absent": false
+   },
+   "4fjmpwqh": {
+    "v": 71,
+    "absent": false
+   },
+   "930cnu55": {
+    "v": 75,
+    "absent": false
+   },
+   "l8ncxcsq": {
+    "absent": true,
+    "v": null
+   },
+   "wdwc3ejr": {
+    "v": 51,
+    "absent": false
+   },
+   "gu9fdcuz": {
+    "v": 83,
+    "absent": false
+   },
+   "agkditnr": {
+    "v": 77,
+    "absent": false
+   },
+   "exab3fzp": {
+    "v": 72,
+    "absent": false
+   },
+   "1w07pb1h": {
+    "v": 64,
+    "absent": false
+   },
+   "00dmr0b1": {
+    "v": 73,
+    "absent": false
+   },
+   "gxkgz85i": {
+    "v": 69,
+    "absent": false
+   },
+   "jvtpao9o": {
+    "v": 65,
+    "absent": false
+   },
+   "bo8684uo": {
+    "v": 60,
+    "absent": false
+   },
+   "j2qrm2si": {
+    "v": 82,
+    "absent": false
+   },
+   "d4oqp38v": {
+    "v": 74,
+    "absent": false
+   },
+   "777hdozh": {
+    "v": 65,
+    "absent": false
+   },
+   "m6is2ma3": {
+    "v": 74,
+    "absent": false
+   },
+   "x5ztj0pz": {
+    "v": 86,
+    "absent": false
+   },
+   "jvqgb2xr": {
+    "v": 76,
+    "absent": false
+   },
+   "ln4clxmn": {
+    "v": 92,
+    "absent": false
+   },
+   "jlfk13mr": {
+    "v": 83,
+    "absent": false
+   },
+   "arj99bt1": {
+    "v": 72,
+    "absent": false
+   },
+   "exajc987": {
+    "v": 67,
+    "absent": false
+   },
+   "yzij08hq": {
+    "v": 57,
+    "absent": false
+   },
+   "xclvc7sr": {
+    "v": 67,
+    "absent": false
+   },
+   "iqn12qtk": {
+    "v": 86,
+    "absent": false
+   },
+   "prnsd1ky": {
+    "absent": true,
+    "v": null
+   },
+   "17mjq011": {
+    "v": 63,
+    "absent": false
+   },
+   "g1k4hh74": {
+    "v": 60,
+    "absent": false
+   },
+   "5dz5h52q": {
+    "absent": true,
+    "v": null
+   },
+   "gkntmtyy": {
+    "v": 93,
+    "absent": false
+   },
+   "qo6akxmi": {
+    "v": 66,
+    "absent": false
+   },
+   "0c98uj9j": {
+    "v": 69,
+    "absent": false
+   },
+   "qendxmb3": {
+    "v": 100,
+    "absent": false
+   },
+   "0c79d2bl": {
+    "v": 57,
+    "absent": false
+   },
+   "hm8b1dyi": {
+    "v": 97,
+    "absent": false
+   },
+   "u2rx9ysz": {
+    "v": 87,
+    "absent": false
+   },
+   "0njn599e": {
+    "v": 54,
+    "absent": false
+   },
+   "g8m5bxbg": {
+    "v": 70,
+    "absent": false
+   },
+   "sk0zfkhq": {
+    "v": 78,
+    "absent": false
+   },
+   "dqtayxzr": {
+    "v": 84,
+    "absent": false
+   },
+   "6e0bzw3g": {
+    "v": 73,
+    "absent": false
+   },
+   "h7fkqxd9": {
+    "v": 87,
+    "absent": false
+   },
+   "dwpzwk2w": {
+    "v": 61,
+    "absent": false
+   },
+   "dntngylh": {
+    "v": 71,
+    "absent": false
+   },
+   "tqvequ3y": {
+    "v": 86,
+    "absent": false
+   },
+   "8niie7l4": {
+    "v": 72,
+    "absent": false
+   },
+   "tbq1uaak": {
+    "v": 94,
+    "absent": false
+   },
+   "q3p7fx00": {
+    "v": 83,
+    "absent": false
+   },
+   "333qg07o": {
+    "absent": true,
+    "v": null
+   },
+   "r5jz9jk2": {
+    "v": 59,
+    "absent": false
+   },
+   "vglj9vuf": {
+    "absent": true,
+    "v": null
+   },
+   "w3ggzoct": {
+    "v": 90,
+    "absent": false
+   },
+   "m1nnl8y2": {
+    "v": 69,
+    "absent": false
+   },
+   "urpc6420": {
+    "v": 62,
+    "absent": false
+   },
+   "miig5rj4": {
+    "v": 59,
+    "absent": false
+   },
+   "qbqmug9x": {
+    "v": 74,
+    "absent": false
+   },
+   "5tk9go0k": {
+    "v": 66,
+    "absent": false
+   },
+   "yb32n5m1": {
+    "v": 81,
+    "absent": false
+   },
+   "yyif4x90": {
+    "v": 83,
+    "absent": false
+   },
+   "mhvdss53": {
+    "v": 88,
+    "absent": false
+   },
+   "zbf3e2xc": {
+    "v": 51,
+    "absent": false
+   },
+   "agvcofmj": {
+    "v": 60,
+    "absent": false
+   },
+   "7f98akv6": {
+    "v": 61,
+    "absent": false
+   },
+   "whjd43j1": {
+    "v": 61,
+    "absent": false
+   },
+   "e2835gva": {
+    "v": 67,
+    "absent": false
+   },
+   "k4e3zr9f": {
+    "v": 83,
+    "absent": false
+   },
+   "3id6os0c": {
+    "v": 51,
+    "absent": false
+   },
+   "okyf06zg": {
+    "v": 60,
+    "absent": false
+   },
+   "pjpjyn24": {
+    "v": 69,
+    "absent": false
+   },
+   "ct94sezk": {
+    "v": 86,
+    "absent": false
+   },
+   "lhgeqgfd": {
+    "v": 70,
+    "absent": false
+   },
+   "oue1iyyy": {
+    "v": 85,
+    "absent": false
+   },
+   "c6cdd4au": {
+    "v": 63,
+    "absent": false
+   },
+   "r85jjo52": {
+    "v": 72,
+    "absent": false
+   },
+   "6rxrsxpu": {
+    "v": 77,
+    "absent": false
+   },
+   "qcfqribd": {
+    "v": 92,
+    "absent": false
+   },
+   "oaprxyd4": {
+    "v": 66,
+    "absent": false
+   },
+   "shn3kp9b": {
+    "v": 70,
+    "absent": false
+   },
+   "eq22kun6": {
+    "v": 74,
+    "absent": false
+   },
+   "sd45zsy0": {
+    "v": 77,
+    "absent": false
+   },
+   "13zcg1mw": {
+    "v": 99,
+    "absent": false
+   },
+   "8nqdrefn": {
+    "v": 79,
+    "absent": false
+   },
+   "6ymolfnx": {
+    "v": 64,
+    "absent": false
+   },
+   "js4gix0a": {
+    "v": 66,
+    "absent": false
+   },
+   "07e5fsxc": {
+    "v": 62,
+    "absent": false
+   },
+   "gs8y1kg2": {
+    "v": 67,
+    "absent": false
+   },
+   "cuj414zo": {
+    "v": 61,
+    "absent": false
+   },
+   "onyi1apn": {
+    "v": 56,
+    "absent": false
+   },
+   "9hwtl4e0": {
+    "v": 72,
+    "absent": false
+   },
+   "62610lgg": {
+    "v": 86,
+    "absent": false
+   },
+   "wuagti88": {
+    "v": 75,
+    "absent": false
+   },
+   "fxks5zv3": {
+    "v": 74,
+    "absent": false
+   },
+   "r1fiz91v": {
+    "v": 57,
+    "absent": false
+   },
+   "1on4ynm3": {
+    "v": 79,
+    "absent": false
+   },
+   "n3x1jerg": {
+    "v": 91,
+    "absent": false
+   },
+   "xucpjiec": {
+    "v": 75,
+    "absent": false
+   },
+   "qkan64v5": {
+    "v": 65,
+    "absent": false
+   },
+   "3a31o74t": {
+    "v": 53,
+    "absent": false
+   },
+   "h4h7d0jo": {
+    "v": 87,
+    "absent": false
+   },
+   "1oyyo6np": {
+    "v": 70,
+    "absent": false
+   },
+   "aazml3be": {
+    "v": 73,
+    "absent": false
+   },
+   "zixl4xgk": {
+    "v": 69,
+    "absent": false
+   },
+   "799s6kah": {
+    "v": 61,
+    "absent": false
+   },
+   "p83og9ol": {
+    "v": 75,
+    "absent": false
+   },
+   "4am9irlf": {
+    "v": 72,
+    "absent": false
+   },
+   "5igj1enp": {
+    "v": 94,
+    "absent": false
+   },
+   "lrsto4nu": {
+    "v": 80,
+    "absent": false
+   },
+   "oct6zch6": {
+    "v": 76,
+    "absent": false
+   },
+   "wicif9fv": {
+    "v": 60,
+    "absent": false
+   },
+   "nivd3059": {
+    "v": 70,
+    "absent": false
+   },
+   "15lsfth2": {
+    "v": 94,
+    "absent": false
+   },
+   "bfk0tte5": {
+    "v": 76,
+    "absent": false
+   },
+   "wkrfrr83": {
+    "v": 69,
+    "absent": false
+   },
+   "aogecg8x": {
+    "v": 66,
+    "absent": false
+   },
+   "xkq0gfs3": {
+    "v": 75,
+    "absent": false
+   },
+   "id369ls0": {
+    "v": 66,
+    "absent": false
+   },
+   "cv2q3v2s": {
+    "v": 63,
+    "absent": false
+   },
+   "5exbk9ap": {
+    "v": 50,
+    "absent": false
+   },
+   "v806l7vi": {
+    "v": 70,
+    "absent": false
+   },
+   "ih9tafrv": {
+    "v": 82,
+    "absent": false
+   }
+  },
+  "7p98jd87": {
+   "bvi2aiu6": {
+    "v": 81,
+    "absent": false,
+    "note": ""
+   },
+   "c506uxkb": {
+    "v": 57,
+    "absent": false,
+    "note": ""
+   },
+   "ujv4oand": {
+    "v": 61,
+    "absent": false,
+    "note": ""
+   },
+   "2jq5svoa": {
+    "v": 48,
+    "absent": false,
+    "note": ""
+   },
+   "qk05ifhh": {
+    "v": 68,
+    "absent": false,
+    "note": ""
+   },
+   "58oo45vk": {
+    "v": 71,
+    "absent": false,
+    "note": ""
+   },
+   "mdyc39ji": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "fst9lvzu": {
+    "v": 81,
+    "absent": false,
+    "note": ""
+   },
+   "cady6zm0": {
+    "v": 88,
+    "absent": false,
+    "note": ""
+   },
+   "xqc4l5l5": {
+    "v": 87,
+    "absent": false,
+    "note": ""
+   },
+   "tt5jxza8": {
+    "v": 72,
+    "absent": false,
+    "note": ""
+   },
+   "gh35znqu": {
+    "v": 62,
+    "absent": false,
+    "note": ""
+   },
+   "gxpl06y0": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "91hmu5xr": {
+    "v": 79,
+    "absent": false,
+    "note": ""
+   },
+   "nl7xnjya": {
+    "v": 50,
+    "absent": false,
+    "note": ""
+   },
+   "fi68opaa": {
+    "v": 87,
+    "absent": false,
+    "note": ""
+   },
+   "jcqdlwcc": {
+    "v": 69,
+    "absent": false,
+    "note": ""
+   },
+   "8p26kvt1": {
+    "v": 71,
+    "absent": false,
+    "note": ""
+   },
+   "7nx30r5c": {
+    "v": 70,
+    "absent": false,
+    "note": ""
+   },
+   "p8p0lxb1": {
+    "v": 90,
+    "absent": false,
+    "note": ""
+   },
+   "061bxexf": {
+    "v": null,
+    "absent": true,
+    "note": "病假"
+   },
+   "9nag1bl4": {
+    "v": 57,
+    "absent": false,
+    "note": ""
+   },
+   "ai8iw33l": {
+    "v": 78,
+    "absent": false,
+    "note": ""
+   },
+   "n6vvb4cy": {
+    "v": 88,
+    "absent": false,
+    "note": ""
+   },
+   "scvmh7tr": {
+    "v": 88,
+    "absent": false,
+    "note": ""
+   },
+   "9isw4cqq": {
+    "v": 75,
+    "absent": false,
+    "note": ""
+   },
+   "atvz9l78": {
+    "v": 64,
+    "absent": false,
+    "note": ""
+   },
+   "y81bp97j": {
+    "v": 82,
+    "absent": false,
+    "note": ""
+   },
+   "0okf20wf": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "20ahzi1x": {
+    "v": 66,
+    "absent": false,
+    "note": ""
+   },
+   "xpt8k34b": {
+    "v": 72,
+    "absent": false,
+    "note": ""
+   },
+   "307q66ka": {
+    "v": 84,
+    "absent": false,
+    "note": ""
+   },
+   "m06f12my": {
+    "v": 58,
+    "absent": false,
+    "note": ""
+   },
+   "12az3p1z": {
+    "v": 72,
+    "absent": false,
+    "note": ""
+   },
+   "zso964m0": {
+    "v": 62,
+    "absent": false,
+    "note": ""
+   },
+   "s150c3h2": {
+    "v": 85,
+    "absent": false,
+    "note": ""
+   },
+   "h453a55c": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "a9s23zii": {
+    "v": 50,
+    "absent": false,
+    "note": ""
+   },
+   "v1bztlef": {
+    "v": 53,
+    "absent": false,
+    "note": ""
+   },
+   "975tmuq2": {
+    "v": 76,
+    "absent": false,
+    "note": ""
+   },
+   "oo6ibh0v": {
+    "v": 97,
+    "absent": false,
+    "note": ""
+   },
+   "4w5wjvog": {
+    "v": 80,
+    "absent": false
+   },
+   "0cbezg8v": {
+    "v": 61,
+    "absent": false
+   },
+   "n9jpoei1": {
+    "v": 69,
+    "absent": false
+   },
+   "qfutsu1y": {
+    "v": 72,
+    "absent": false
+   },
+   "5qtejngg": {
+    "v": 56,
+    "absent": false
+   },
+   "p45irgon": {
+    "v": 58,
+    "absent": false
+   },
+   "gu3a5eul": {
+    "v": 49,
+    "absent": false
+   },
+   "34qhv7bv": {
+    "v": 92,
+    "absent": false
+   },
+   "kma2enbn": {
+    "v": 44,
+    "absent": false
+   },
+   "t5rem9ay": {
+    "v": 74,
+    "absent": false
+   },
+   "8wjfkbvu": {
+    "v": 83,
+    "absent": false
+   },
+   "610ki54n": {
+    "v": 68,
+    "absent": false
+   },
+   "j5q80za7": {
+    "v": 31,
+    "absent": false
+   },
+   "xrrrppk4": {
+    "v": 67,
+    "absent": false
+   },
+   "4fjmpwqh": {
+    "v": 64,
+    "absent": false
+   },
+   "930cnu55": {
+    "v": 66,
+    "absent": false
+   },
+   "l8ncxcsq": {
+    "v": 64,
+    "absent": false
+   },
+   "wdwc3ejr": {
+    "v": 48,
+    "absent": false
+   },
+   "gu9fdcuz": {
+    "v": 83,
+    "absent": false
+   },
+   "agkditnr": {
+    "v": 82,
+    "absent": false
+   },
+   "exab3fzp": {
+    "v": 76,
+    "absent": false
+   },
+   "1w07pb1h": {
+    "v": 60,
+    "absent": false
+   },
+   "00dmr0b1": {
+    "v": 66,
+    "absent": false
+   },
+   "gxkgz85i": {
+    "v": 72,
+    "absent": false
+   },
+   "jvtpao9o": {
+    "v": 61,
+    "absent": false
+   },
+   "bo8684uo": {
+    "v": 65,
+    "absent": false
+   },
+   "d4oqp38v": {
+    "v": 71,
+    "absent": false
+   },
+   "777hdozh": {
+    "v": 68,
+    "absent": false
+   },
+   "m6is2ma3": {
+    "v": 68,
+    "absent": false
+   },
+   "x5ztj0pz": {
+    "v": 82,
+    "absent": false
+   },
+   "jvqgb2xr": {
+    "v": 76,
+    "absent": false
+   },
+   "ln4clxmn": {
+    "v": 92,
+    "absent": false
+   },
+   "jlfk13mr": {
+    "v": 87,
+    "absent": false
+   },
+   "arj99bt1": {
+    "v": 72,
+    "absent": false
+   },
+   "exajc987": {
+    "v": 65,
+    "absent": false
+   },
+   "yzij08hq": {
+    "v": 64,
+    "absent": false
+   },
+   "xclvc7sr": {
+    "v": 75,
+    "absent": false
+   },
+   "iqn12qtk": {
+    "v": 80,
+    "absent": false
+   },
+   "prnsd1ky": {
+    "v": 92,
+    "absent": false
+   },
+   "17mjq011": {
+    "v": 69,
+    "absent": false
+   },
+   "g1k4hh74": {
+    "v": 63,
+    "absent": false
+   },
+   "5dz5h52q": {
+    "v": 79,
+    "absent": false
+   },
+   "gkntmtyy": {
+    "v": 91,
+    "absent": false
+   },
+   "qo6akxmi": {
+    "v": 80,
+    "absent": false
+   },
+   "0c98uj9j": {
+    "v": 71,
+    "absent": false
+   },
+   "qendxmb3": {
+    "v": 90,
+    "absent": false
+   },
+   "0c79d2bl": {
+    "v": 59,
+    "absent": false
+   },
+   "hm8b1dyi": {
+    "v": 100,
+    "absent": false
+   },
+   "u2rx9ysz": {
+    "v": 96,
+    "absent": false
+   },
+   "0njn599e": {
+    "v": 44,
+    "absent": false
+   },
+   "g8m5bxbg": {
+    "v": 76,
+    "absent": false
+   },
+   "sk0zfkhq": {
+    "v": 79,
+    "absent": false
+   },
+   "dqtayxzr": {
+    "v": 84,
+    "absent": false
+   },
+   "6e0bzw3g": {
+    "v": 80,
+    "absent": false
+   },
+   "h7fkqxd9": {
+    "v": 78,
+    "absent": false
+   },
+   "dwpzwk2w": {
+    "v": 62,
+    "absent": false
+   },
+   "dntngylh": {
+    "v": 72,
+    "absent": false
+   },
+   "tqvequ3y": {
+    "v": 88,
+    "absent": false
+   },
+   "8niie7l4": {
+    "v": 75,
+    "absent": false
+   },
+   "tbq1uaak": {
+    "v": 90,
+    "absent": false
+   },
+   "q3p7fx00": {
+    "v": 85,
+    "absent": false
+   },
+   "333qg07o": {
+    "v": 78,
+    "absent": false
+   },
+   "r5jz9jk2": {
+    "v": 56,
+    "absent": false
+   },
+   "vglj9vuf": {
+    "v": 81,
+    "absent": false
+   },
+   "w3ggzoct": {
+    "v": 86,
+    "absent": false
+   },
+   "m1nnl8y2": {
+    "v": 62,
+    "absent": false
+   },
+   "urpc6420": {
+    "v": 70,
+    "absent": false
+   },
+   "miig5rj4": {
+    "v": 64,
+    "absent": false
+   },
+   "qbqmug9x": {
+    "v": 70,
+    "absent": false
+   },
+   "5tk9go0k": {
+    "v": 62,
+    "absent": false
+   },
+   "yb32n5m1": {
+    "v": 83,
+    "absent": false
+   },
+   "yyif4x90": {
+    "v": 91,
+    "absent": false
+   },
+   "mhvdss53": {
+    "v": 87,
+    "absent": false
+   },
+   "zbf3e2xc": {
+    "v": 55,
+    "absent": false
+   },
+   "agvcofmj": {
+    "v": 61,
+    "absent": false
+   },
+   "7f98akv6": {
+    "v": 68,
+    "absent": false
+   },
+   "whjd43j1": {
+    "v": 59,
+    "absent": false
+   },
+   "e2835gva": {
+    "v": 67,
+    "absent": false
+   },
+   "k4e3zr9f": {
+    "v": 89,
+    "absent": false
+   },
+   "3id6os0c": {
+    "v": 50,
+    "absent": false
+   },
+   "okyf06zg": {
+    "v": 68,
+    "absent": false
+   },
+   "pjpjyn24": {
+    "v": 62,
+    "absent": false
+   },
+   "ct94sezk": {
+    "v": 80,
+    "absent": false
+   },
+   "lhgeqgfd": {
+    "v": 81,
+    "absent": false
+   },
+   "oue1iyyy": {
+    "v": 80,
+    "absent": false
+   },
+   "c6cdd4au": {
+    "v": 57,
+    "absent": false
+   },
+   "r85jjo52": {
+    "v": 71,
+    "absent": false
+   },
+   "6rxrsxpu": {
+    "v": 80,
+    "absent": false
+   },
+   "qcfqribd": {
+    "v": 96,
+    "absent": false
+   },
+   "oaprxyd4": {
+    "absent": true,
+    "v": null
+   },
+   "shn3kp9b": {
+    "v": 74,
+    "absent": false
+   },
+   "eq22kun6": {
+    "v": 80,
+    "absent": false
+   },
+   "sd45zsy0": {
+    "v": 71,
+    "absent": false
+   },
+   "13zcg1mw": {
+    "v": 98,
+    "absent": false
+   },
+   "8nqdrefn": {
+    "v": 82,
+    "absent": false
+   },
+   "6ymolfnx": {
+    "v": 65,
+    "absent": false
+   },
+   "js4gix0a": {
+    "v": 71,
+    "absent": false
+   },
+   "07e5fsxc": {
+    "absent": true,
+    "v": null
+   },
+   "gs8y1kg2": {
+    "v": 60,
+    "absent": false
+   },
+   "cuj414zo": {
+    "v": 56,
+    "absent": false
+   },
+   "onyi1apn": {
+    "absent": true,
+    "v": null
+   },
+   "9hwtl4e0": {
+    "v": 74,
+    "absent": false
+   },
+   "62610lgg": {
+    "v": 84,
+    "absent": false
+   },
+   "wuagti88": {
+    "v": 70,
+    "absent": false
+   },
+   "fxks5zv3": {
+    "v": 76,
+    "absent": false
+   },
+   "r1fiz91v": {
+    "v": 57,
+    "absent": false
+   },
+   "1on4ynm3": {
+    "v": 80,
+    "absent": false
+   },
+   "n3x1jerg": {
+    "v": 98,
+    "absent": false
+   },
+   "xucpjiec": {
+    "v": 68,
+    "absent": false
+   },
+   "qkan64v5": {
+    "v": 70,
+    "absent": false
+   },
+   "3a31o74t": {
+    "v": 50,
+    "absent": false
+   },
+   "h4h7d0jo": {
+    "v": 81,
+    "absent": false
+   },
+   "1oyyo6np": {
+    "v": 65,
+    "absent": false
+   },
+   "aazml3be": {
+    "absent": true,
+    "v": null
+   },
+   "zixl4xgk": {
+    "v": 68,
+    "absent": false
+   },
+   "799s6kah": {
+    "v": 61,
+    "absent": false
+   },
+   "p83og9ol": {
+    "v": 72,
+    "absent": false
+   },
+   "4am9irlf": {
+    "v": 67,
+    "absent": false
+   },
+   "5igj1enp": {
+    "v": 94,
+    "absent": false
+   },
+   "lrsto4nu": {
+    "v": 86,
+    "absent": false
+   },
+   "oct6zch6": {
+    "v": 73,
+    "absent": false
+   },
+   "wicif9fv": {
+    "v": 57,
+    "absent": false
+   },
+   "nivd3059": {
+    "v": 74,
+    "absent": false
+   },
+   "15lsfth2": {
+    "v": 98,
+    "absent": false
+   },
+   "bfk0tte5": {
+    "v": 84,
+    "absent": false
+   },
+   "wkrfrr83": {
+    "v": 76,
+    "absent": false
+   },
+   "aogecg8x": {
+    "v": 64,
+    "absent": false
+   },
+   "xkq0gfs3": {
+    "v": 84,
+    "absent": false
+   },
+   "id369ls0": {
+    "v": 66,
+    "absent": false
+   },
+   "cv2q3v2s": {
+    "v": 62,
+    "absent": false
+   },
+   "5exbk9ap": {
+    "v": 53,
+    "absent": false
+   },
+   "v806l7vi": {
+    "v": 75,
+    "absent": false
+   },
+   "ih9tafrv": {
+    "v": 87,
+    "absent": false
+   }
+  },
+  "e0hucbik": {
+   "bvi2aiu6": {
+    "v": 92,
+    "absent": false,
+    "note": ""
+   },
+   "c506uxkb": {
+    "v": 54,
+    "absent": false,
+    "note": ""
+   },
+   "ujv4oand": {
+    "v": 65,
+    "absent": false,
+    "note": ""
+   },
+   "2jq5svoa": {
+    "v": 51,
+    "absent": false,
+    "note": ""
+   },
+   "qk05ifhh": {
+    "v": 72,
+    "absent": false,
+    "note": ""
+   },
+   "58oo45vk": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "mdyc39ji": {
+    "v": 83,
+    "absent": false,
+    "note": ""
+   },
+   "fst9lvzu": {
+    "v": 83,
+    "absent": false,
+    "note": ""
+   },
+   "cady6zm0": {
+    "v": 92,
+    "absent": false,
+    "note": ""
+   },
+   "xqc4l5l5": {
+    "v": 100,
+    "absent": false,
+    "note": ""
+   },
+   "tt5jxza8": {
+    "v": 73,
+    "absent": false,
+    "note": ""
+   },
+   "gh35znqu": {
+    "v": 79,
+    "absent": false,
+    "note": ""
+   },
+   "gxpl06y0": {
+    "v": 78,
+    "absent": false,
+    "note": ""
+   },
+   "91hmu5xr": {
+    "v": 78,
+    "absent": false,
+    "note": ""
+   },
+   "nl7xnjya": {
+    "v": 46,
+    "absent": false,
+    "note": ""
+   },
+   "fi68opaa": {
+    "v": 83,
+    "absent": false,
+    "note": ""
+   },
+   "jcqdlwcc": {
+    "v": 74,
+    "absent": false,
+    "note": ""
+   },
+   "8p26kvt1": {
+    "v": 73,
+    "absent": false,
+    "note": ""
+   },
+   "7nx30r5c": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "p8p0lxb1": {
+    "v": 92,
+    "absent": false,
+    "note": ""
+   },
+   "061bxexf": {
+    "v": 65,
+    "absent": false,
+    "note": ""
+   },
+   "9nag1bl4": {
+    "v": 58,
+    "absent": false,
+    "note": ""
+   },
+   "ai8iw33l": {
+    "v": 77,
+    "absent": false,
+    "note": ""
+   },
+   "n6vvb4cy": {
+    "v": 82,
+    "absent": false,
+    "note": ""
+   },
+   "scvmh7tr": {
+    "v": 76,
+    "absent": false,
+    "note": ""
+   },
+   "9isw4cqq": {
+    "v": 71,
+    "absent": false,
+    "note": ""
+   },
+   "atvz9l78": {
+    "v": 65,
+    "absent": false,
+    "note": ""
+   },
+   "y81bp97j": {
+    "v": 86,
+    "absent": false,
+    "note": ""
+   },
+   "0okf20wf": {
+    "v": 68,
+    "absent": false,
+    "note": ""
+   },
+   "20ahzi1x": {
+    "v": 69,
+    "absent": false,
+    "note": ""
+   },
+   "xpt8k34b": {
+    "v": 83,
+    "absent": false,
+    "note": ""
+   },
+   "307q66ka": {
+    "v": 80,
+    "absent": false,
+    "note": ""
+   },
+   "m06f12my": {
+    "v": null,
+    "absent": true,
+    "note": "病假"
+   },
+   "12az3p1z": {
+    "v": 72,
+    "absent": false,
+    "note": ""
+   },
+   "zso964m0": {
+    "v": 65,
+    "absent": false,
+    "note": ""
+   },
+   "s150c3h2": {
+    "v": 72,
+    "absent": false,
+    "note": ""
+   },
+   "h453a55c": {
+    "v": 88,
+    "absent": false,
+    "note": ""
+   },
+   "a9s23zii": {
+    "v": 54,
+    "absent": false,
+    "note": ""
+   },
+   "v1bztlef": {
+    "v": 63,
+    "absent": false,
+    "note": ""
+   },
+   "975tmuq2": {
+    "v": 86,
+    "absent": false,
+    "note": ""
+   },
+   "oo6ibh0v": {
+    "v": 96,
+    "absent": false,
+    "note": ""
+   },
+   "4w5wjvog": {
+    "v": 75,
+    "absent": false
+   },
+   "0cbezg8v": {
+    "v": 59,
+    "absent": false
+   },
+   "n9jpoei1": {
+    "v": 60,
+    "absent": false
+   },
+   "qfutsu1y": {
+    "v": 71,
+    "absent": false
+   },
+   "5qtejngg": {
+    "v": 55,
+    "absent": false
+   },
+   "p45irgon": {
+    "v": 57,
+    "absent": false
+   },
+   "gu3a5eul": {
+    "v": 52,
+    "absent": false
+   },
+   "34qhv7bv": {
+    "v": 92,
+    "absent": false
+   },
+   "kma2enbn": {
+    "v": 39,
+    "absent": false
+   },
+   "t5rem9ay": {
+    "v": 77,
+    "absent": false
+   },
+   "8wjfkbvu": {
+    "v": 82,
+    "absent": false
+   },
+   "610ki54n": {
+    "v": 72,
+    "absent": false
+   },
+   "j5q80za7": {
+    "v": 28,
+    "absent": false
+   },
+   "xrrrppk4": {
+    "v": 64,
+    "absent": false
+   },
+   "4fjmpwqh": {
+    "v": 60,
+    "absent": false
+   },
+   "930cnu55": {
+    "v": 76,
+    "absent": false
+   },
+   "l8ncxcsq": {
+    "v": 63,
+    "absent": false
+   },
+   "wdwc3ejr": {
+    "v": 58,
+    "absent": false
+   },
+   "gu9fdcuz": {
+    "v": 79,
+    "absent": false
+   },
+   "agkditnr": {
+    "v": 81,
+    "absent": false
+   },
+   "exab3fzp": {
+    "v": 71,
+    "absent": false
+   },
+   "1w07pb1h": {
+    "v": 65,
+    "absent": false
+   },
+   "00dmr0b1": {
+    "v": 75,
+    "absent": false
+   },
+   "gxkgz85i": {
+    "v": 78,
+    "absent": false
+   },
+   "jvtpao9o": {
+    "v": 62,
+    "absent": false
+   },
+   "bo8684uo": {
+    "v": 63,
+    "absent": false
+   },
+   "j2qrm2si": {
+    "absent": true,
+    "v": null
+   },
+   "d4oqp38v": {
+    "v": 71,
+    "absent": false
+   },
+   "777hdozh": {
+    "v": 63,
+    "absent": false
+   },
+   "m6is2ma3": {
+    "v": 66,
+    "absent": false
+   },
+   "x5ztj0pz": {
+    "v": 83,
+    "absent": false
+   },
+   "jvqgb2xr": {
+    "v": 79,
+    "absent": false
+   },
+   "ln4clxmn": {
+    "v": 96,
+    "absent": false
+   },
+   "jlfk13mr": {
+    "v": 89,
+    "absent": false
+   },
+   "arj99bt1": {
+    "v": 69,
+    "absent": false
+   },
+   "exajc987": {
+    "v": 63,
+    "absent": false
+   },
+   "yzij08hq": {
+    "v": 65,
+    "absent": false
+   },
+   "xclvc7sr": {
+    "v": 79,
+    "absent": false
+   },
+   "iqn12qtk": {
+    "v": 91,
+    "absent": false
+   },
+   "prnsd1ky": {
+    "v": 98,
+    "absent": false
+   },
+   "17mjq011": {
+    "v": 68,
+    "absent": false
+   },
+   "g1k4hh74": {
+    "v": 58,
+    "absent": false
+   },
+   "5dz5h52q": {
+    "v": 76,
+    "absent": false
+   },
+   "gkntmtyy": {
+    "v": 95,
+    "absent": false
+   },
+   "qo6akxmi": {
+    "v": 80,
+    "absent": false
+   },
+   "0c98uj9j": {
+    "v": null,
+    "absent": false
+   },
+   "qendxmb3": {
+    "v": 86,
+    "absent": false
+   },
+   "0c79d2bl": {
+    "v": 62,
+    "absent": false
+   },
+   "hm8b1dyi": {
+    "v": 97,
+    "absent": false
+   },
+   "u2rx9ysz": {
+    "v": 93,
+    "absent": false
+   },
+   "0njn599e": {
+    "v": 48,
+    "absent": false
+   },
+   "g8m5bxbg": {
+    "v": 75,
+    "absent": false
+   },
+   "sk0zfkhq": {
+    "v": 74,
+    "absent": false
+   },
+   "dqtayxzr": {
+    "v": 85,
+    "absent": false
+   },
+   "6e0bzw3g": {
+    "v": 80,
+    "absent": false
+   },
+   "h7fkqxd9": {
+    "v": 90,
+    "absent": false
+   },
+   "dwpzwk2w": {
+    "v": 59,
+    "absent": false
+   },
+   "dntngylh": {
+    "v": 69,
+    "absent": false
+   },
+   "tqvequ3y": {
+    "v": 87,
+    "absent": false
+   },
+   "8niie7l4": {
+    "v": 73,
+    "absent": false
+   },
+   "tbq1uaak": {
+    "v": 90,
+    "absent": false
+   },
+   "q3p7fx00": {
+    "v": 83,
+    "absent": false
+   },
+   "333qg07o": {
+    "v": 78,
+    "absent": false
+   },
+   "r5jz9jk2": {
+    "v": 58,
+    "absent": false
+   },
+   "vglj9vuf": {
+    "v": 81,
+    "absent": false
+   },
+   "w3ggzoct": {
+    "v": 91,
+    "absent": false
+   },
+   "m1nnl8y2": {
+    "v": 69,
+    "absent": false
+   },
+   "urpc6420": {
+    "v": 67,
+    "absent": false
+   },
+   "miig5rj4": {
+    "v": 64,
+    "absent": false
+   },
+   "qbqmug9x": {
+    "v": 66,
+    "absent": false
+   },
+   "5tk9go0k": {
+    "v": 61,
+    "absent": false
+   },
+   "yb32n5m1": {
+    "v": 88,
+    "absent": false
+   },
+   "yyif4x90": {
+    "v": 81,
+    "absent": false
+   },
+   "mhvdss53": {
+    "v": 78,
+    "absent": false
+   },
+   "zbf3e2xc": {
+    "v": 49,
+    "absent": false
+   },
+   "agvcofmj": {
+    "v": 57,
+    "absent": false
+   },
+   "7f98akv6": {
+    "v": 62,
+    "absent": false
+   },
+   "whjd43j1": {
+    "v": 56,
+    "absent": false
+   },
+   "e2835gva": {
+    "v": 70,
+    "absent": false
+   },
+   "k4e3zr9f": {
+    "v": 86,
+    "absent": false
+   },
+   "3id6os0c": {
+    "v": 53,
+    "absent": false
+   },
+   "okyf06zg": {
+    "v": 60,
+    "absent": false
+   },
+   "pjpjyn24": {
+    "v": 66,
+    "absent": false
+   },
+   "ct94sezk": {
+    "v": 81,
+    "absent": false
+   },
+   "lhgeqgfd": {
+    "v": 80,
+    "absent": false
+   },
+   "oue1iyyy": {
+    "v": 75,
+    "absent": false
+   },
+   "c6cdd4au": {
+    "v": 53,
+    "absent": false
+   },
+   "r85jjo52": {
+    "v": 66,
+    "absent": false
+   },
+   "6rxrsxpu": {
+    "v": 80,
+    "absent": false
+   },
+   "qcfqribd": {
+    "v": 95,
+    "absent": false
+   },
+   "oaprxyd4": {
+    "v": 67,
+    "absent": false
+   },
+   "shn3kp9b": {
+    "v": 73,
+    "absent": false
+   },
+   "eq22kun6": {
+    "v": 78,
+    "absent": false
+   },
+   "sd45zsy0": {
+    "v": 77,
+    "absent": false
+   },
+   "13zcg1mw": {
+    "v": 100,
+    "absent": false
+   },
+   "8nqdrefn": {
+    "v": 73,
+    "absent": false
+   },
+   "6ymolfnx": {
+    "v": 72,
+    "absent": false
+   },
+   "js4gix0a": {
+    "v": 70,
+    "absent": false
+   },
+   "07e5fsxc": {
+    "absent": true,
+    "v": null
+   },
+   "gs8y1kg2": {
+    "v": 69,
+    "absent": false
+   },
+   "cuj414zo": {
+    "v": 57,
+    "absent": false
+   },
+   "onyi1apn": {
+    "v": 70,
+    "absent": false
+   },
+   "9hwtl4e0": {
+    "v": 80,
+    "absent": false
+   },
+   "62610lgg": {
+    "v": 83,
+    "absent": false
+   },
+   "wuagti88": {
+    "v": 68,
+    "absent": false
+   },
+   "fxks5zv3": {
+    "v": 74,
+    "absent": false
+   },
+   "r1fiz91v": {
+    "v": 59,
+    "absent": false
+   },
+   "1on4ynm3": {
+    "v": 80,
+    "absent": false
+   },
+   "n3x1jerg": {
+    "v": 95,
+    "absent": false
+   },
+   "xucpjiec": {
+    "v": 74,
+    "absent": false
+   },
+   "qkan64v5": {
+    "v": 75,
+    "absent": false
+   },
+   "3a31o74t": {
+    "v": 51,
+    "absent": false
+   },
+   "h4h7d0jo": {
+    "v": 82,
+    "absent": false
+   },
+   "1oyyo6np": {
+    "v": 71,
+    "absent": false
+   },
+   "aazml3be": {
+    "v": 66,
+    "absent": false
+   },
+   "zixl4xgk": {
+    "v": 75,
+    "absent": false
+   },
+   "799s6kah": {
+    "v": 57,
+    "absent": false
+   },
+   "p83og9ol": {
+    "v": 72,
+    "absent": false
+   },
+   "4am9irlf": {
+    "v": 78,
+    "absent": false
+   },
+   "5igj1enp": {
+    "v": 93,
+    "absent": false
+   },
+   "lrsto4nu": {
+    "v": 78,
+    "absent": false
+   },
+   "oct6zch6": {
+    "v": 75,
+    "absent": false
+   },
+   "wicif9fv": {
+    "v": 57,
+    "absent": false
+   },
+   "nivd3059": {
+    "v": 71,
+    "absent": false
+   },
+   "15lsfth2": {
+    "v": 91,
+    "absent": false
+   },
+   "bfk0tte5": {
+    "absent": true,
+    "v": null
+   },
+   "wkrfrr83": {
+    "v": 73,
+    "absent": false
+   },
+   "aogecg8x": {
+    "v": 67,
+    "absent": false
+   },
+   "xkq0gfs3": {
+    "v": 86,
+    "absent": false
+   },
+   "id369ls0": {
+    "v": 59,
+    "absent": false
+   },
+   "cv2q3v2s": {
+    "v": 61,
+    "absent": false
+   },
+   "5exbk9ap": {
+    "v": 51,
+    "absent": false
+   },
+   "v806l7vi": {
+    "v": 75,
+    "absent": false
+   },
+   "ih9tafrv": {
+    "v": 79,
+    "absent": false
+   }
+  },
+  "c2i3jd3i": {
+   "bvi2aiu6": {
+    "absent": true,
+    "v": null
+   },
+   "c506uxkb": {
+    "v": 72,
+    "absent": false
+   },
+   "ujv4oand": {
+    "v": 66,
+    "absent": false
+   },
+   "2jq5svoa": {
+    "v": 83,
+    "absent": false
+   },
+   "qk05ifhh": {
+    "v": 68,
+    "absent": false
+   },
+   "58oo45vk": {
+    "v": 68,
+    "absent": false
+   },
+   "mdyc39ji": {
+    "v": 76,
+    "absent": false
+   },
+   "fst9lvzu": {
+    "v": 70,
+    "absent": false
+   },
+   "cady6zm0": {
+    "v": 61,
+    "absent": false
+   },
+   "xqc4l5l5": {
+    "v": 74,
+    "absent": false
+   },
+   "tt5jxza8": {
+    "v": 56,
+    "absent": false
+   },
+   "gh35znqu": {
+    "v": 78,
+    "absent": false
+   },
+   "gxpl06y0": {
+    "absent": true,
+    "v": null
+   },
+   "91hmu5xr": {
+    "v": 90,
+    "absent": false
+   }
+  },
+  "prdzyimk": {
+   "bvi2aiu6": {
+    "v": 50,
+    "absent": false
+   },
+   "c506uxkb": {
+    "v": 56,
+    "absent": false
+   },
+   "ujv4oand": {
+    "v": 73,
+    "absent": false
+   },
+   "qk05ifhh": {
+    "v": 74,
+    "absent": false
+   },
+   "58oo45vk": {
+    "v": 77,
+    "absent": false
+   },
+   "mdyc39ji": {
+    "v": 77,
+    "absent": false
+   },
+   "fst9lvzu": {
+    "v": 96,
+    "absent": false
+   },
+   "cady6zm0": {
+    "absent": true,
+    "v": null
+   },
+   "xqc4l5l5": {
+    "v": 86,
+    "absent": false
+   },
+   "tt5jxza8": {
+    "v": 61,
+    "absent": false
+   },
+   "gh35znqu": {
+    "v": 68,
+    "absent": false
+   },
+   "gxpl06y0": {
+    "v": 71,
+    "absent": false
+   },
+   "91hmu5xr": {
+    "v": 68,
+    "absent": false
+   },
+   "nl7xnjya": {
+    "v": 81,
+    "absent": false
+   }
+  },
+  "aivycbmj": {
+   "bvi2aiu6": {
+    "v": 68,
+    "absent": false
+   },
+   "c506uxkb": {
+    "v": 86,
+    "absent": false
+   },
+   "ujv4oand": {
+    "v": 68,
+    "absent": false
+   },
+   "2jq5svoa": {
+    "v": 79,
+    "absent": false
+   },
+   "qk05ifhh": {
+    "v": 83,
+    "absent": false
+   },
+   "58oo45vk": {
+    "v": 77,
+    "absent": false
+   },
+   "mdyc39ji": {
+    "v": 67,
+    "absent": false
+   },
+   "fst9lvzu": {
+    "absent": true,
+    "v": null
+   },
+   "cady6zm0": {
+    "absent": true,
+    "v": null
+   },
+   "xqc4l5l5": {
+    "v": 77,
+    "absent": false
+   },
+   "tt5jxza8": {
+    "v": 82,
+    "absent": false
+   },
+   "gh35znqu": {
+    "v": 80,
+    "absent": false
+   },
+   "gxpl06y0": {
+    "v": 67,
+    "absent": false
+   },
+   "91hmu5xr": {
+    "v": 91,
+    "absent": false
+   }
+  }
+ }
+}

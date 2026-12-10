@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="blue" data-motion="full">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成绩分析 v0.3.5</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">分</div>
+      <div>
+        <div class="brand-name">成绩分析</div>
+        <div class="brand-sub">本地版 v0.3.5</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#/home" data-route="home" class="active">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.3 10 3l7 6.3V17a1 1 0 0 1-1 1h-4v-6H8v6H4a1 1 0 0 1-1-1z"/></svg>
+        首页
+      </a>
+      <a href="#/classes" data-route="classes">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7" r="3"/><path d="M2.5 18c0-3 2.2-5 5-5s5 2 5 5"/><path d="M13.5 4.4a3 3 0 0 1 0 5.2"/><path d="M15 18c0-2-.8-3.6-2.2-4.4"/></svg>
+        班级
+      </a>
+      <a href="#/exams" data-route="exams">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="12" height="15" rx="2"/><path d="M7 8h6M7 12h6"/></svg>
+        考试
+      </a>
+      <a href="#/entry" data-route="entry">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16.5v-3.2L12.3 5l3 3L7 16.5z"/><path d="M11 6.2l3 3"/></svg>
+        成绩录入
+      </a>
+      <a href="#/analysis" data-route="analysis">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16V9.5M9 16V6M14 16v-3.6"/><path d="M2.5 16.5h15"/></svg>
+        分析
+      </a>
+      <a href="#/settings" data-route="settings">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="3"/><path d="M10 2.6v2.2M10 15.2v2.2M2.6 10h2.2M15.2 10h2.2"/></svg>
+        设置
+      </a>
+    </nav>
+    <div class="side-foot">
+      数据仅保存在本机
+      <b id="saveState">—</b>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <h1 id="pageTitle">首页</h1>
+      <span class="tagline">v0.3.5 · 单机版</span>
+      <div class="spacer"></div>
+      <button class="btn sm" id="manualSave" title="立即写入本机文件">保存</button>
+      <span id="saveBadge" class="save-badge">—</span>
+      <button class="btn sm" id="modeToggle" title="切换深色 / 浅色">◐</button>
+      <div class="theme-dots" id="themeDots" role="group" aria-label="主题色切换"></div>
+    </header>
+    <main class="content" id="view"></main>
+  </div>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toast"></div>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+  <a href="#/home" data-route="home">首页</a>
+  <a href="#/entry" data-route="entry">录入</a>
+  <a href="#/analysis" data-route="analysis">分析</a>
+  <a href="#/classes" data-route="classes">班级</a>
+  <a href="#/settings" data-route="settings">设置</a>
+</nav>
+
+<script src="charts.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
